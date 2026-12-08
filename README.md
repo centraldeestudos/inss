@@ -1,6 +1,6 @@
 # Central de Estudos · INSS
 
-Central de Estudos by Klogan Labs para o concurso INSS (Técnico do Seguro Social). Projeto independente, sem vínculo com o INSS.
+Central de Estudos para o concurso INSS (Técnico do Seguro Social). Projeto independente, sem vínculo com o INSS.
 
 - Endereço: https://centraldeestudos.github.io/inss/ (em construção)
 - Abrir no computador: `npm start` → http://localhost:5173
