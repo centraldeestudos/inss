@@ -495,8 +495,8 @@ function primeirosPassos() {
   const licaoBD = LICOES.some((l) => S.licoes[l.id]?.concluidaEm);
   return [
     { ok: Boolean(S.perfil.foto || S.perfil.bio || S.perfil.cidade), titulo: 'Personalize seu perfil', detalhe: 'Coloque uma foto e conte um pouco sobre você.', href: '#/perfil' },
-    { ok: Boolean(S.licoes[AULAS[0].id]?.concluidaEm), titulo: 'Faça a aula interativa de Lógica', detalhe: 'Tabela-verdade com botões: mude V e F e veja o resultado.', href: `#/aula/${AULAS[0].id}` },
-    { ok: licaoBD, titulo: 'Conclua uma microlição', detalhe: 'Etapas curtas, com prática na hora.', href: `#/licao/${LICOES[0].id}` },
+    { ok: Boolean(S.licoes[AULAS[0].id]?.concluidaEm), titulo: 'Faça sua primeira aula', detalhe: 'Leia a explicação e pratique com questões comentadas.', href: `#/aula/${AULAS[0].id}` },
+    ...(LICOES.length ? [{ ok: licaoBD, titulo: 'Conclua uma microlição', detalhe: 'Etapas curtas, com prática na hora.', href: `#/licao/${LICOES[0].id}` }] : []),
     { ok: S.tentativas.length >= 10, titulo: 'Responda 10 questões', detalhe: `Você já respondeu ${Math.min(S.tentativas.length, 10)} de 10.`, href: '#/questoes' },
     { ok: S.notas.length >= 1, titulo: 'Escreva sua primeira nota', detalhe: 'Explicar com suas palavras ajuda a fixar.', href: '#/caderno?aba=notas' },
   ];
@@ -623,7 +623,7 @@ function viewTrilha() {
       <span class="nome">${esc(d.nome)}</span>
       <span class="bar" role="img" aria-label="Retido ${Math.round(pr.retido)}%, praticado ${Math.round(pr.praticado)}% dos tópicos"><i style="width:${pr.retido}%;background:var(--ok)"></i><i style="width:${pr.praticado}%;background:var(--brand)"></i></span>
       <span class="chips-row">
-        <span class="chip">${due} para revisar</span><span class="chip">${d.questoes} questões · ${d.questoes * d.peso} pts</span><span class="chip">${d.topicos.length} tópicos</span>
+        <span class="chip">${due} para revisar</span><span class="chip">${d.itensBloco} itens no bloco</span><span class="chip">${d.topicos.length} tópicos</span>
         <span class="chip">${nLic ? `${nLic} ${nLic === 1 ? 'lição' : 'lições'}` : 'Lições em produção'}</span>
         <span class="chip">${todasQuestoes().filter((qq) => qq.disciplina === d.id).length} no banco</span>
       </span></a>`;
@@ -687,7 +687,7 @@ function viewDisciplina(id) {
   });
   return `<p style="margin:0 0 .6rem"><a href="#/trilha" class="btn ghost small" style="padding-left:0">← Trilha</a></p>
   <section class="unidade" style="--u-bg:${fg}">
-    <div><div class="kicker" style="color:#fff;opacity:.9">${d.grupo} · ${d.questoes} questões · peso ${d.peso}</div><h1 style="margin:.2rem 0 0;color:#fff">${esc(d.nome)}</h1></div>
+    <div><div class="kicker" style="color:#fff;opacity:.9">${d.grupo} · ${d.itensBloco} itens no bloco · peso ${d.peso}</div><h1 style="margin:.2rem 0 0;color:#fff">${esc(d.nome)}</h1></div>
     <a class="btn white-out" href="#/questoes/praticar?d=${d.id}">Praticar</a>
   </section>
   <div class="trilha-stats" aria-label="Seu progresso"><span>${ICO.chama}<b>${pl.ofensiva(S, hoje()).dias}</b></span><span>${ICO.raio}<b>${pl.xpTotal(S)}</b> XP</span><span>${ICO.estrela}<b>${aulasDisc.reduce((t, a) => t + jg.estrelasAula(S, a.id), 0)}</b>/${aulasDisc.length * 3}</span></div>

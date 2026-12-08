@@ -5,7 +5,7 @@ export const CURSO = {
   sigla: 'INSS',                   // aparece no topo: "Curso: INSS · cargo"
   cargo: 'Técnico do Seguro Social',
   orgao: 'o INSS',                   // usado no aviso "sem vínculo com ..."
-  edital: 'Edital ainda não cadastrado', // rótulo curto da matriz em uso: troque por 'Matriz do edital' (sem ano e sem "antigo")
+  edital: 'Matriz do edital', // rótulo curto da matriz em uso: troque por 'Matriz do edital' (sem ano e sem "antigo")
   fuso: 'America/Bahia',                // fuso usado para "hoje" e para a saudação
 };
 

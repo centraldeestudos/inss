@@ -120,11 +120,13 @@ export function progressoPorDisciplina(s, disciplinas, questoes) {
 // A próxima do ciclo é a que está mais abaixo da sua fatia nas últimas 4 semanas.
 export function proximaDoCiclo(s, disciplinas, hoje) {
   const desde = addDays(hoje, -27);
-  const total = disciplinas.reduce((a, d) => a + d.questoes * d.peso, 0);
+  // Divisão pedagógica uniforme dentro de blocos sem distribuição oficial.
+  const carga = (d) => (d.questoes ?? d.itensBloco / disciplinas.filter((x) => x.grupo === d.grupo).length) * d.peso;
+  const total = disciplinas.reduce((a, d) => a + carga(d), 0);
   const recentes = (s.tentativas || []).filter((t) => t.data >= desde);
   const n = recentes.length;
   const linhas = disciplinas.map((d) => {
-    const alvo = (d.questoes * d.peso) / total;
+    const alvo = carga(d) / total;
     const feitas = recentes.filter((t) => t.disciplina === d.id).length;
     const real = n ? feitas / n : 0;
     return { id: d.id, nome: d.nome, alvo, real, feitas, falta: alvo - real };
