@@ -6,8 +6,10 @@
 import { LABS } from './labs/index.js';
 import { AULAS_PORT_L, QUESTOES_PORT_L } from './aulas-port-lote.js';
 
-export const QUESTOES_AULAS = [...QUESTOES_PORT_L];
-export const AULAS = [...AULAS_PORT_L];
+import { complementoPort } from './aulas-port-complemento-lote.js';
+
+export const QUESTOES_AULAS = [...QUESTOES_PORT_L, ...complementoPort.questoes];
+export const AULAS = [...AULAS_PORT_L, ...complementoPort.aulas];
 
 // Liga os laboratórios genéricos às aulas que não têm visual próprio.
 for (const a of AULAS) if (!a.visual && LABS[a.id]) { a.visual = 'lab'; a.lab = LABS[a.id]; }

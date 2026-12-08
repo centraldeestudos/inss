@@ -5,8 +5,10 @@ export const alt = (texto, comentario, correta = false) => (correta ? { texto, c
 // o: { id, disciplina, topico, skill, aula: {...campos da aula}, qs: [[enunciado, pistas[], simples, alternativas[]], ...] }
 export function mk(o) {
   const slug = o.topico.toLowerCase().replace('-', '');
-  const questoes = o.qs.map((x, i) => ({ skill: o.skill, disciplina: o.disciplina, topico: o.topico, versao: 1, autoria: autoria(o.topico), id: `aula-${slug}-q${i + 1}`, enunciado: x[0], pistas: x[1], simples: x[2], alternativas: x[3] }));
-  const aula = { ...o.aula, id: o.id, disciplina: o.disciplina, topico: o.topico, skill: o.skill, visual: null, estado: 'em_revisao', autoria: autoria(o.topico), exercicioAcompanhado: questoes[0].id, exercicioIndependente: questoes[1].id, exercicioExtra: questoes[2].id };
+  const credito = autoria(o.topico);
+  if (o.autor) Object.assign(credito, { autor: o.autor, revisaoTecnica: 'Revisão humana pendente' });
+  const questoes = o.qs.map((x, i) => ({ skill: o.skill, disciplina: o.disciplina, topico: o.topico, versao: 1, autoria: credito, id: `aula-${slug}-q${i + 1}`, enunciado: x[0], pistas: x[1], simples: x[2], alternativas: x[3] }));
+  const aula = { ...o.aula, id: o.id, disciplina: o.disciplina, topico: o.topico, skill: o.skill, visual: null, estado: 'em_revisao', autoria: credito, exercicioAcompanhado: questoes[0].id, exercicioIndependente: questoes[1].id, exercicioExtra: questoes[2].id };
   return { aula, questoes };
 }
 export const juntar = (lista) => ({ aulas: lista.map((x) => x.aula), questoes: lista.flatMap((x) => x.questoes) });
