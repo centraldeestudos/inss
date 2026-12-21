@@ -6,8 +6,10 @@ import { LOTE_GERAL_CONST_03 } from './lote-geral-const-03.js';
 import { LOTE_GERAL_CONST_04 } from './lote-geral-const-04.js';
 import { LOTE_GERAL_ADM_01 } from './lote-geral-adm-01.js';
 import { LOTE_GERAL_ADM_02 } from './lote-geral-adm-02.js';
+import { LOTE_GERAL_ADM_03 } from './lote-geral-adm-03.js';
+import { LOTE_GERAL_ADM_04 } from './lote-geral-adm-04.js';
 
 export const LOTES_GERAL = [
   ...LOTE_GERAL_CONST_01, ...LOTE_GERAL_CONST_02, ...LOTE_GERAL_CONST_03, ...LOTE_GERAL_CONST_04,
-  ...LOTE_GERAL_ADM_01, ...LOTE_GERAL_ADM_02,
+  ...LOTE_GERAL_ADM_01, ...LOTE_GERAL_ADM_02, ...LOTE_GERAL_ADM_03, ...LOTE_GERAL_ADM_04,
 ];
