@@ -15,10 +15,11 @@ import { LOTE_GERAL_ETIC_04 } from './lote-geral-etic-04.js';
 import { LOTE_GERAL_PORT_01 } from './lote-geral-port-01.js';
 import { LOTE_GERAL_PORT_02 } from './lote-geral-port-02.js';
 import { LOTE_GERAL_PORT_03 } from './lote-geral-port-03.js';
+import { LOTE_GERAL_PORT_04 } from './lote-geral-port-04.js';
 
 export const LOTES_GERAL = [
   ...LOTE_GERAL_CONST_01, ...LOTE_GERAL_CONST_02, ...LOTE_GERAL_CONST_03, ...LOTE_GERAL_CONST_04,
   ...LOTE_GERAL_ADM_01, ...LOTE_GERAL_ADM_02, ...LOTE_GERAL_ADM_03, ...LOTE_GERAL_ADM_04,
   ...LOTE_GERAL_ETIC_01, ...LOTE_GERAL_ETIC_02, ...LOTE_GERAL_ETIC_03, ...LOTE_GERAL_ETIC_04,
-  ...LOTE_GERAL_PORT_01, ...LOTE_GERAL_PORT_02, ...LOTE_GERAL_PORT_03,
+  ...LOTE_GERAL_PORT_01, ...LOTE_GERAL_PORT_02, ...LOTE_GERAL_PORT_03, ...LOTE_GERAL_PORT_04,
 ];
