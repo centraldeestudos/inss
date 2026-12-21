@@ -20,6 +20,8 @@ import { LOTE_GERAL_INFO_01 } from './lote-geral-info-01.js';
 import { LOTE_GERAL_INFO_02 } from './lote-geral-info-02.js';
 import { LOTE_GERAL_INFO_03 } from './lote-geral-info-03.js';
 import { LOTE_GERAL_INFO_04 } from './lote-geral-info-04.js';
+import { LOTE_GERAL_RLM_01 } from './lote-geral-rlm-01.js';
+import { LOTE_GERAL_RLM_02 } from './lote-geral-rlm-02.js';
 
 export const LOTES_GERAL = [
   ...LOTE_GERAL_CONST_01, ...LOTE_GERAL_CONST_02, ...LOTE_GERAL_CONST_03, ...LOTE_GERAL_CONST_04,
@@ -27,4 +29,5 @@ export const LOTES_GERAL = [
   ...LOTE_GERAL_ETIC_01, ...LOTE_GERAL_ETIC_02, ...LOTE_GERAL_ETIC_03, ...LOTE_GERAL_ETIC_04,
   ...LOTE_GERAL_PORT_01, ...LOTE_GERAL_PORT_02, ...LOTE_GERAL_PORT_03, ...LOTE_GERAL_PORT_04,
   ...LOTE_GERAL_INFO_01, ...LOTE_GERAL_INFO_02, ...LOTE_GERAL_INFO_03, ...LOTE_GERAL_INFO_04,
+  ...LOTE_GERAL_RLM_01, ...LOTE_GERAL_RLM_02,
 ];
