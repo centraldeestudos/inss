@@ -71,4 +71,7 @@ export const LOTE_GERAL_INFO_04 = itensCE('INFO', 'inss-info-l04', [
   ['INFO-06', 'O ataque man-in-the-middle ocorre quando o atacante se coloca entre duas partes que se comunicam, podendo interceptar ou alterar os dados.', true, 'Comum em redes inseguras.'],
   ['INFO-06', 'Excluir o e-mail de phishing sem abri-lo e sem clicar em links é uma reação adequada ao recebê-lo.', true, 'Também é bom reportá-lo à equipe de segurança.'],
   ['INFO-06', 'Para verificar se um link é legítimo, basta observar o texto exibido na mensagem, que corresponde sempre ao endereço real.', false, 'O texto pode ser diferente do destino. É preciso conferir o endereço real, por exemplo passando o mouse sobre o link.'],
+  ['INFO-06', 'O worm e o vírus são sinônimos, pois ambos dependem de um arquivo hospedeiro para se propagar.', false, 'Só o vírus depende de hospedeiro. O worm se propaga sozinho.'],
+  ['INFO-06', 'O endereço "inss-beneficio.com.br-atualizacao.net" pertence, com segurança, ao domínio oficial do INSS, por conter a palavra "inss".', false, 'O domínio real é o final do endereço (atualizacao.net). Golpistas usam nomes oficiais no início para enganar.'],
+  ['INFO-06', 'Pagar o resgate exigido por um ransomware garante a devolução dos dados e impede novos ataques.', false, 'Não há garantia de recuperação, e o pagamento financia e estimula novos ataques.'],
 ]);
