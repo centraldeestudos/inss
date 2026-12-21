@@ -1,5 +1,7 @@
-// Banco de treino. Para cada matéria, crie um arquivo (ex.: port-1.js):
-//   import { criarTreino } from './base.js'; const t = criarTreino('PORT');
-//   export const TREINO_PORT_1 = [t('tr-port01-1', 'PORT-01', 'enunciado', 'jeito simples', [['correta', 'comentário'], ['errada', 'comentário'], ...])];
-// e junte aqui.
-export const QUESTOES_TREINO = [];
+// Banco de treino do INSS: itens certo/errado no estilo Cebraspe (formato em ce.js). Autorais, em revisão.
+import { TREINO_PORT, TREINO_ETIC } from './port-etic.js';
+import { TREINO_CONST, TREINO_ADM } from './direito.js';
+import { TREINO_INFO, TREINO_RLM } from './info-rlm.js';
+import { TREINO_PREV } from './prev.js';
+
+export const QUESTOES_TREINO = [...TREINO_PORT, ...TREINO_ETIC, ...TREINO_CONST, ...TREINO_ADM, ...TREINO_INFO, ...TREINO_RLM, ...TREINO_PREV];
