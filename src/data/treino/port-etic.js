@@ -19,7 +19,7 @@ export const TREINO_PORT = itensCE('PORT', 'inss-port', [
 ]);
 
 export const TREINO_ETIC = itensCE('ETIC', 'inss-etic', [
-  ['ETIC-01', 'Segundo o Código de Ética do Servidor Público Civil do Poder Executivo Federal, a pena aplicável pela Comissão de Ética é a de censura.', true, 'A comissão aplica censura. Demissão e suspensão são do processo disciplinar da Lei nº 8.112/1990.'],
+  ['ETIC-01', 'Segundo o Código de Ética do Servidor Público Civil do Poder Executivo Federal, a pena aplicável pela Comissão de Ética é a de suspensão.', false, 'A única pena que a comissão de ética aplica é a censura. Suspensão e demissão são penalidades disciplinares, aplicadas em processo próprio.'],
   ['ETIC-01', 'A Comissão de Ética pode aplicar a pena de demissão ao servidor que pratica falta ética grave.', false, 'A pena ética é a censura. Se houver infração disciplinar, a comissão pode encaminhar o caso para apuração própria.'],
   ['ETIC-01', 'De acordo com o Código de Ética, a função pública se integra à vida particular do servidor, de modo que fatos de sua conduta privada podem acrescer ou diminuir seu bom conceito na vida funcional.', true, 'O Código liga a conduta pessoal à imagem do servidor no serviço público.'],
   ['ETIC-01', 'O servidor pode omitir uma informação verdadeira quando ela for contrária aos interesses da própria Administração.', false, 'Toda pessoa tem direito à verdade. O servidor não pode omiti-la ou falseá-la, ainda que contrária aos interesses da Administração.'],
