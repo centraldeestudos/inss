@@ -25,7 +25,7 @@ export const VESPERA_CONST = {
     "cai": [
       "A administração pública direta e indireta obedece aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência.",
       "O prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período.",
-      "É permitida a acumulação remunerada de um cargo de professor com outro técnico ou científico, desde que haja compatibilidade de horários.",
+      "É permitida a acumulação remunerada de um cargo de professor com outro de qualquer natureza, desde que haja compatibilidade de horários.",
       "As pessoas jurídicas de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, independentemente de dolo ou culpa.",
       "O servidor estável pode perder o cargo mediante procedimento de avaliação periódica de desempenho, assegurada a ampla defesa.",
       "Os atos de improbidade administrativa podem importar a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário.",
