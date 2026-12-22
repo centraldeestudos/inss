@@ -16,5 +16,5 @@ test('banco de treino do INSS: itens certo/errado, um gabarito, assunto do edita
   for (const d of DISCIPLINAS) assert.ok(QUESTOES_TREINO.some((q) => q.disciplina === d.id), `sem itens: ${d.id}`);
   // Gabarito equilibrado: nem tudo "Certo".
   const certos = QUESTOES_TREINO.filter((q) => q.alternativas[0].correta).length / QUESTOES_TREINO.length;
-  assert.ok(certos > 0.5 && certos < 0.8, String(certos));
+  assert.ok(certos > 0.42 && certos < 0.62, String(certos));
 });
