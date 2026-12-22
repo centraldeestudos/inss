@@ -1,83 +1,115 @@
-// Resumo de véspera — RLM. Montado a partir das aulas e questões do app, com complementos escritos à mão nos assuntos sem aula. Em revisão.
+// Resumo de véspera — RLM. Montado a partir das aulas e questões do app. Em revisão.
 export const VESPERA_RLM = {
   "RLM-01": {
     "cai": [
-      "A frase \"Que horas são?\" não é uma proposição, pois não pode ser classificada como verdadeira ou falsa.",
-      "Uma proposição composta formada por quatro proposições simples distintas tem tabela-verdade com 16 linhas.",
-      "Se P é verdadeira e Q é falsa, então a proposição P → Q é falsa.",
-      "A negação de \"Pedro estuda e trabalha\" é \"Pedro não estuda ou não trabalha\"."
+      "**Proposição** é uma frase declarativa que pode ser **verdadeira (V) ou falsa (F)**, mas não as duas.",
+      "Pergunta, ordem, exclamação e desejo não são proposições.",
+      "Negar “se...então” não gera outro “se...então”.",
+      "**Sentença aberta** tem algo sem definir, como “x + 2 = 5”. Só depois de dar valor a x sabemos se é V ou F.",
+      "**Conectivos** ligam proposições: e, ou, ou...ou, se...então, se e somente se.",
+      "“Mas” costuma valer como “e”.",
+      "**E (P ∧ Q):** V só quando as duas são V.",
+      "**Ou (P ∨ Q):** F só quando as duas são F."
     ],
     "numeros": [
-      "Tabela-verdade com n proposições simples tem **2ⁿ linhas** (3 proposições = 8 linhas)."
+      "E: V só em V-V.",
+      "Ou: F só em F-F.",
+      "Ou...ou: V com valores diferentes.",
+      "Se...então: F só em V-F."
     ],
     "pegadinhas": [
-      "**Erro comum:** negar \"p e q\" como \"não p e não q\". **Certo:** a negação de \"p e q\" é \"não p **ou** não q\" (De Morgan).",
-      "**Item errado:** \"A sentença \"x + 3 = 5\" é uma proposição simples verdadeira.\" **Certo:** É uma sentença aberta: o valor depende de x. Só vira proposição quando x é definido.",
-      "**Item errado:** \"Uma proposição composta formada por três proposições simples distintas tem tabela-verdade com 6 linhas.\" **Certo:** 2³ = 8 linhas, e não 6.",
-      "**Item errado:** \"A negação de \"Se chove, então a rua fica molhada\" é \"Se não chove, então a rua não fica molhada\".\" **Certo:** Nega-se a condicional mantendo a primeira parte e negando a segunda: \"Chove e a rua não fica molhada\"."
+      "**Erro comum:** negar “e” e manter “e”. **Certo:** Troque por “ou”.",
+      "**Erro comum:** dizer que P → Q equivale a Q → P. **Certo:** A recíproca pode ter outro valor.",
+      "**Erro comum:** negar “todo” com “nenhum”. **Certo:** Use “algum não”.",
+      "**Item errado:** \"A frase “Que dia bonito!” é uma proposição lógica.\" **Certo:** Frase exclamativa não recebe valor lógico; portanto não é proposição.",
+      "**Item errado:** \"“Se estudo, então passo” equivale a “Se não estudo, então não passo”.\" **Certo:** A equivalente é “se não passo, então não estudo”."
     ],
     "base": [
-      "Conteúdo do edital: lógica proposicional, conectivos e equivalências."
+      "Lógica Proposicional (slides da disciplina Matemática Discreta) — Proposições, conectivos, condicional, bicondicional e equivalências."
     ]
   },
   "RLM-02": {
     "cai": [
-      "**Tautologia:** proposição sempre verdadeira, qualquer que seja o valor das simples (ex.: \"p ou não p\").",
-      "**Contradição:** sempre falsa (ex.: \"p e não p\"). **Contingência:** pode ser verdadeira ou falsa.",
-      "**Equivalências que mais caem:** \"se p, então q\" equivale a \"se não q, então não p\" e a \"não p ou q\".",
-      "A proposição P ∨ ¬P é uma tautologia.",
-      "A proposição (P ∧ Q) → P é uma tautologia.",
-      "A proposição P → (P ∨ Q) é uma tautologia."
+      "**Tautologia:** composta que é **sempre verdadeira**.",
+      "**Contradição:** é **sempre falsa**.",
+      "Uma linha F basta para não ser tautologia.",
+      "**Contingência:** às vezes é verdadeira e às vezes é falsa.",
+      "Para descobrir, monte a tabela e olhe a **última coluna**.",
+      "Ser verdadeira hoje não torna a frase uma tautologia.",
+      "**P ou não P** é tautologia: uma das partes sempre será V.",
+      "**P e não P** é contradição: as duas não podem ser V juntas.",
+      "Confira a tabela inteira ou use o atalho; não olhe só a primeira linha."
+    ],
+    "numeros": [
+      "Só V: tautologia.",
+      "Só F: contradição.",
+      "V e F: contingência."
     ],
     "pegadinhas": [
-      "**Erro comum:** achar que \"se p, então q\" equivale a \"se q, então p\". **Certo:** a recíproca não é equivalente; a contrapositiva é.",
-      "**Erro comum:** negar \"se p, então q\" como \"se p, então não q\". **Certo:** a negação é \"p e não q\".",
-      "**Item errado:** \"A proposição P ∧ ¬P é uma tautologia.\" **Certo:** É uma contradição: P e não P nunca são verdadeiras ao mesmo tempo.",
-      "**Item errado:** \"A proposição P → Q é equivalente a Q → P.\" **Certo:** P → Q equivale a ¬Q → ¬P (contrapositiva). Q → P é a recíproca, que não é equivalente."
+      "**Erro comum:** chamar toda frase verdadeira de tautologia. **Certo:** Ela deve ser verdadeira em todas as linhas.",
+      "**Erro comum:** parar na primeira linha V. **Certo:** Uma linha não prova tudo.",
+      "**Erro comum:** trocar contradição por contingência. **Certo:** Contradição só tem F.",
+      "**Item errado:** \"Se uma proposição composta é verdadeira em três das quatro linhas, ela é uma tautologia.\" **Certo:** Com valores V e F, trata-se de contingência.",
+      "**Item errado:** \"A proposição (P ∨ Q) → P é uma tautologia.\" **Certo:** Teste P falsa e Q verdadeira."
     ],
     "base": [
-      "Conteúdo do edital: tautologia, contradição e equivalências lógicas."
+      "Lógica Proposicional (slides da disciplina Matemática Discreta) — Proposições, conectivos, condicional, bicondicional e equivalências."
     ]
   },
   "RLM-03": {
     "cai": [
-      "**União** (A ∪ B): está em pelo menos um. **Interseção** (A ∩ B): está nos dois. **Diferença** (A − B): está em A e não em B.",
-      "**Quantidade da união:** n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
-      "Em problemas com três conjuntos, comece o diagrama de Venn **pelo centro** (a interseção dos três) e vá para fora.",
-      "Se A = {1, 2, 3, 4} e B = {3, 4, 5}, então A − B = {1, 2}.",
-      "Um conjunto com 4 elementos possui 16 subconjuntos, incluindo o vazio e o próprio conjunto.",
-      "Em uma pesquisa com 100 pessoas, 60 leem o jornal A, 50 leem o jornal B e 20 leem os dois. Nesse caso, 10 pessoas não leem nenhum dos dois jornais.",
-      "Em uma turma de 40 alunos, 25 gostam de matemática, 20 gostam de português e 8 não gostam de nenhuma das duas. Assim, 13 alunos gostam das duas matérias."
+      "**Conjunto** é uma coleção de elementos. Se 2 está no conjunto A, escrevemos 2 ∈ A.",
+      "**União (A ∪ B):** quem está em A, em B ou nos dois.",
+      "“Usa A” pode incluir quem usa os dois. “Usa **apenas** A” não inclui.",
+      "**Interseção (A ∩ B):** quem está nos dois.",
+      "**Diferença (A − B):** quem está só em A.",
+      "“Pelo menos um” é união.",
+      "Desenhe círculos que se cruzam e comece pelo **meio**.",
+      "**Dois conjuntos:** n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Subtraímos o meio porque foi contado duas vezes."
+    ],
+    "numeros": [
+      "União: em pelo menos um.",
+      "Interseção: em todos os indicados.",
+      "Diferença: em um e não no outro.",
+      "Complementar: fora do conjunto, dentro do total."
     ],
     "pegadinhas": [
-      "**Erro comum:** somar os grupos sem tirar a interseção. **Certo:** quem está nos dois foi contado duas vezes; subtraia uma vez.",
-      "**Erro comum:** esquecer quem não está em nenhum conjunto. **Certo:** total = união + os que ficaram de fora.",
-      "**Item errado:** \"Se A = {1, 2, 3, 4} e B = {3, 4, 5}, então A ∪ B tem 7 elementos.\" **Certo:** Na união os repetidos contam uma vez: A ∪ B = {1, 2, 3, 4, 5}, com 5 elementos."
+      "**Erro comum:** somar 70 + 60 sem tirar 25. **Certo:** O meio seria contado duas vezes.",
+      "**Erro comum:** colocar 70 em “só Meu INSS”. **Certo:** 70 é o círculo inteiro.",
+      "**Erro comum:** escrever 1 ⊂ {1, 2}. **Certo:** 1 é elemento: use ∈.",
+      "**Item errado:** \"Nesse mesmo grupo, 40 pessoas falam apenas inglês.\" **Certo:** Falam apenas inglês 40 − 10 = 30 pessoas.",
+      "**Item errado:** \"Se A está contido em B, então todo elemento de B pertence a A.\" **Certo:** A garantia é inversa: todo elemento de A pertence a B."
     ],
     "base": [
-      "Conteúdo do edital: operações com conjuntos e diagramas."
+      "Portal da Matemática OBMEP — Conjuntos, operações, razões e porcentagens."
     ]
   },
   "RLM-04": {
     "cai": [
-      "**Porcentagem é fração de 100:** 25% = 25/100 = 0,25.",
-      "**Aumentos e descontos sucessivos se multiplicam:** subir 10% e depois 10% dá ×1,10 × 1,10 = ×1,21 (21%, não 20%).",
-      "**Fator:** aumento de x% → multiplica por (1 + x/100); desconto de x% → por (1 − x/100).",
-      "Dois aumentos sucessivos de 10% equivalem a um aumento total de 21%.",
-      "Se o preço de um produto passou de R$ 80 para R$ 100, o aumento foi de 25%.",
-      "15% de 240 é igual a 36."
+      "**Porcentagem** é uma parte de cada 100. 25% são 25 de 100, ou 0,25.",
+      "Para achar 25% de 80, faça 0,25 × 80 = 20.",
+      "Pergunte sempre: porcentagem **de quê**?",
+      "Atalho: 10% é dividir por 10; 1% é dividir por 100; 50% é metade; 25% é a metade da metade.",
+      "**Aumento:** multiplique por 1 + taxa. Aumentar 15%: × 1,15.",
+      "Dois aumentos de 10% são 21%.",
+      "**Desconto:** multiplique por 1 − taxa. Desconto de 15%: × 0,85.",
+      "**Sucessivos:** multiplique os fatores. Não some as taxas."
     ],
     "numeros": [
-      "Subir 20% e depois descer 20% deixa o valor em **96%** do original (1,2 × 0,8 = 0,96)."
+      "Parte = taxa × total.",
+      "Aumento: × (1 + taxa).",
+      "Desconto: × (1 − taxa).",
+      "Variação: diferença ÷ valor antigo."
     ],
     "pegadinhas": [
-      "**Erro comum:** achar que +20% e −20% voltam ao valor inicial. **Certo:** sobra 96%, perda de 4%.",
-      "**Erro comum:** calcular a variação sobre o valor final. **Certo:** a variação percentual é sempre sobre o valor de partida.",
-      "**Item errado:** \"Um produto que sofre aumento de 20% e, em seguida, desconto de 20% volta ao preço original.\" **Certo:** 1,20 × 0,80 = 0,96. O preço final é 4% menor que o original.",
-      "**Item errado:** \"Se o preço de um produto caiu de R$ 100 para R$ 80, a redução foi de 25%.\" **Certo:** Redução de 20 sobre o valor inicial 100: 20%. Os 25% seriam calculados sobre 80, o que está errado."
+      "**Erro comum:** somar 10% + 10% em aumentos sucessivos. **Certo:** O segundo incide sobre valor já aumentado.",
+      "**Erro comum:** dividir a diferença pelo valor novo. **Certo:** Na variação, a base é o antigo.",
+      "**Erro comum:** tirar 15% de 230 para achar o original. **Certo:** Divida por 1,15.",
+      "**Item errado:** \"Se um valor passou de R$ 400 para R$ 500, o aumento foi de 20%.\" **Certo:** O aumento foi de 100 ÷ 400 = 25%.",
+      "**Item errado:** \"Depois de um aumento de 25%, um serviço custa R$ 150. O preço anterior era R$ 112,50.\" **Certo:** 150 ÷ 1,25 = 120. O preço anterior era R$ 120."
     ],
     "base": [
-      "Conteúdo do edital: porcentagens e problemas aritméticos."
+      "Portal da Matemática OBMEP — Conjuntos, operações, razões e porcentagens."
     ]
   }
 };

@@ -1,13 +1,14 @@
-// Resumo de véspera — ETIC. Montado a partir das aulas e questões do app, com complementos escritos à mão nos assuntos sem aula. Em revisão.
+// Resumo de véspera — ETIC. Montado a partir das aulas e questões do app. Em revisão.
 export const VESPERA_ETIC = {
   "ETIC-01": {
     "cai": [
-      "Separe três perguntas: qual foi a conduta, quem tem competência e qual procedimento deve seguir? A censura é a pena ética prevista no Código. A possibilidade de outra responsabilização não dá à comissão poder para demitir.",
-      "A apuração pode começar por iniciativa da comissão ou por denúncia fundamentada. A pessoa investigada tem direito ao contraditório e à ampla defesa. A reserva dos trabalhos protege os envolvidos e convive com o direito do investigado de conhecer a imputação e consultar os autos.",
       "Mudar a ordem por amizade usa uma decisão pública para beneficiar um particular. Lia deve resistir à pressão e denunciá-la. Uma prioridade prevista em lei teria fundamento diferente e deveria ser respeitada.",
       "Ética também aparece em escolhas pequenas. Se um usuário não entende uma orientação, cabe explicá-la com atenção. Se a unidade pode resolver uma pendência, deixar a pessoa esperando por comodidade contraria os deveres de atendimento.",
+      "Separe três perguntas: qual foi a conduta, quem tem competência e qual procedimento deve seguir? A censura é a pena ética prevista no Código. A possibilidade de outra responsabilização não dá à comissão poder para demitir.",
       "O Decreto nº 1.171/1994 reúne regras de conduta, deveres e vedações. Ao comparar duas alternativas de atuação, considere o bem comum. O servidor deve prestar contas a tempo e preservar a verdade, inclusive quando a informação sobre seu próprio trabalho lhe é desfavorável.",
-      "Nas comissões previstas no Decreto nº 1.171, são três titulares e três suplentes do quadro permanente. O dirigente máximo os designa para mandatos de três anos, com términos em momentos diferentes."
+      "O Decreto nº 6.029/2007 organiza o Sistema de Gestão da Ética do Poder Executivo Federal. Dele participam a Comissão de Ética Pública (CEP), as comissões instituídas pelo Código e as demais comissões de ética ou equivalentes do Executivo federal. A comissão do órgão orienta os agentes e pode apurar condutas.",
+      "Uma chefia pressiona o técnico a favorecer um conhecido. Recusar o pedido e denunciar a pressão atende ao Código.",
+      "A Comissão de Ética Pública aprova o seu regimento interno."
     ],
     "numeros": [
       "Urbanidade: tratar as pessoas com cortesia e atenção.",

@@ -1,42 +1,59 @@
-// Resumo de véspera — CONST. Montado a partir das aulas e questões do app, com complementos escritos à mão nos assuntos sem aula. Em revisão.
+// Resumo de véspera — CONST. Montado a partir das aulas e questões do app. Em revisão.
 export const VESPERA_CONST = {
   "CONST-01": {
     "cai": [
-      "A casa é asilo inviolável do indivíduo; nela é possível entrar sem o consentimento do morador, a qualquer hora, em caso de flagrante delito, de desastre ou para prestar socorro.",
-      "Uma associação só pode ser compulsoriamente dissolvida por decisão judicial transitada em julgado; para ter as atividades suspensas, basta decisão judicial.",
-      "O habeas data serve para assegurar o conhecimento de informações relativas à pessoa do impetrante constantes de registros de entidades governamentais ou de caráter público.",
-      "O brasileiro nato não será extraditado em nenhuma hipótese.",
-      "A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão.",
-      "São brasileiros natos os nascidos no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país.",
-      "O cargo de ministro de Estado da Defesa é privativo de brasileiro nato.",
-      "O alistamento eleitoral e o voto são facultativos para os maiores de setenta anos."
+      "**Direitos fundamentais** protegem a pessoa e garantem condições de vida digna.",
+      "**Direito** é o bem protegido, como a liberdade. **Garantia** é o instrumento que o protege, como o habeas corpus.",
+      "Reunião: aviso, não autorização.",
+      "O Título II tem cinco partes: direitos individuais e coletivos, sociais, nacionalidade, políticos e partidos.",
+      "Brasileiros e estrangeiros são protegidos. O STF não limita essa proteção ao estrangeiro residente.",
+      "Habeas data não serve para obter dados de terceiros.",
+      "**Características:** históricos, universais, relativos, irrenunciáveis e imprescritíveis em sua essência. Não são absolutos. Têm **aplicação imediata**, e a lista não é fechada.",
+      "**Tratados de direitos humanos:** aprovados em cada Casa, em dois turnos, por 3/5, equivalem a emenda. Sem esse rito, têm, para o STF, força acima da lei e abaixo da Constituição."
+    ],
+    "numeros": [
+      "HC: liberdade de locomoção.",
+      "HD: informação própria.",
+      "MS: direito líquido e certo, sem HC ou HD.",
+      "MI: falta de norma que impede o exercício."
     ],
     "pegadinhas": [
-      "**Item errado:** \"Por determinação judicial, a autoridade policial pode ingressar na casa de alguém durante a noite, sem o consentimento do morador.\" **Certo:** A ordem judicial só autoriza a entrada durante o dia. À noite, sem consentimento, só em flagrante, desastre ou socorro.",
-      "**Item errado:** \"O direito de reunião pacífica, sem armas, em locais abertos ao público depende de autorização prévia da autoridade competente.\" **Certo:** A reunião independe de autorização. Exige-se apenas aviso prévio à autoridade, e ela não pode frustrar outra reunião já marcada para o mesmo local.",
-      "**Item errado:** \"O mandado de injunção é cabível sempre que um direito líquido e certo for violado por ato ilegal de autoridade pública.\" **Certo:** Isso descreve o mandado de segurança. O mandado de injunção cabe quando a falta de norma regulamentadora impede o exercício de um direito.",
-      "**Item errado:** \"A tortura e o tráfico ilícito de entorpecentes são crimes imprescritíveis.\" **Certo:** Tortura, tráfico, terrorismo e hediondos são inafiançáveis e insuscetíveis de graça ou anistia, mas não são imprescritíveis."
+      "**Erro comum:** dizer que os direitos são absolutos. **Certo:** Eles podem ser limitados conforme a Constituição.",
+      "**Erro comum:** exigir advogado no habeas corpus. **Certo:** Qualquer pessoa pode impetrar.",
+      "**Erro comum:** perder a nacionalidade só por obter outra. **Certo:** A regra mudou com a EC nº 131/2023.",
+      "**Erro comum:** cassar direitos políticos. **Certo:** A Constituição proíbe a cassação.",
+      "**Item errado:** \"Para saber o valor da renda de um vizinho registrado em cadastro público, o interessado pode usar habeas data.\" **Certo:** O habeas data protege informações relativas à pessoa do próprio impetrante."
     ],
     "base": [
-      "Constituição Federal de 1988 — Título II, direitos e garantias fundamentais."
+      "Constituição Federal de 1988 (texto compilado) — Arts. 5º a 17, com as EC nº 115/2022, 131/2023 e 142/2026."
     ]
   },
   "CONST-02": {
     "cai": [
-      "A administração pública direta e indireta obedece aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência.",
-      "O prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período.",
-      "É permitida a acumulação remunerada de um cargo de professor com outro de qualquer natureza, desde que haja compatibilidade de horários.",
-      "As pessoas jurídicas de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, independentemente de dolo ou culpa.",
-      "O servidor estável pode perder o cargo mediante procedimento de avaliação periódica de desempenho, assegurada a ampla defesa.",
-      "Os atos de improbidade administrativa podem importar a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário.",
-      "O servidor público investido no mandato de vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo sem prejuízo da remuneração do cargo eletivo."
+      "Os arts. 37 a 41 trazem as regras básicas da administração e dos servidores.",
+      "**Cargo e emprego público** exigem **concurso**. Cargo em comissão é exceção.",
+      "Prova antiga pode trazer “professor com cargo **técnico ou científico**”: era o texto anterior à EC nº 138/2025.",
+      "Em regra, **não se pode acumular** dois cargos públicos pagos.",
+      "O servidor efetivo fica estável após **3 anos** e avaliação especial.",
+      "Prorrogação do concurso: uma vez, pelo mesmo período.",
+      "**Concurso:** validade de **até 2 anos**, prorrogável uma vez por igual período. Aprovado dentro das vagas tem, em regra, direito à nomeação durante a validade, segundo o STF.",
+      "**Acesso:** brasileiros que cumpram requisitos legais e estrangeiros, na forma da lei. Reserva de vagas para pessoas com deficiência."
+    ],
+    "numeros": [
+      "Concurso: até 2 anos + igual período.",
+      "Estabilidade: 3 anos.",
+      "Compulsória: 75 anos.",
+      "Regime próprio da União: 62 e 65 anos na regra geral."
     ],
     "pegadinhas": [
-      "**Item errado:** \"As funções de confiança podem ser exercidas por pessoas sem vínculo com a administração, desde que nomeadas pela autoridade competente.\" **Certo:** Funções de confiança são exclusivas de servidores ocupantes de cargo efetivo. Cargos em comissão é que podem receber pessoas de fora, respeitado o percentual mínimo para servidores de carreira.",
-      "**Item errado:** \"São estáveis após dois anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.\" **Certo:** Desde a Emenda Constitucional nº 19/1998, a estabilidade vem após três anos de efetivo exercício, com avaliação especial de desempenho."
+      "**Erro comum:** prorrogar um concurso várias vezes. **Certo:** Só uma vez.",
+      "**Erro comum:** pagar disponibilidade integral. **Certo:** É proporcional.",
+      "**Erro comum:** aplicar a exigência antiga de cargo técnico. **Certo:** O texto mudou em 2025.",
+      "**Item errado:** \"Concurso com validade de seis meses pode ser prorrogado por dois anos.\" **Certo:** A prorrogação ocorre uma vez, por igual período: seis meses.",
+      "**Item errado:** \"Servidor eleito prefeito pode receber as duas remunerações se os horários forem compatíveis.\" **Certo:** O servidor eleito prefeito afasta-se do cargo e pode optar pela remuneração."
     ],
     "base": [
-      "Constituição Federal de 1988 — Capítulo VII do Título III, administração pública"
+      "Constituição Federal de 1988 (texto compilado) — Arts. 37 a 41, com as EC nº 19/1998, 103/2019 e 138/2025."
     ]
   }
 };
