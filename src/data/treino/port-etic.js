@@ -7,7 +7,7 @@ export const TREINO_PORT = itensCE('PORT', 'inss-port', [
   ['PORT-09', 'Em "Entregue o documento a ela", não ocorre crase, pois não se usa artigo antes de pronome pessoal.', true, 'Antes de pronome pessoal reto ou oblíquo não há crase.'],
   ['PORT-11', 'A frase "Fazem dois anos que o benefício foi concedido" está de acordo com a norma-padrão.', false, 'O verbo fazer indicando tempo é impessoal e fica no singular: "Faz dois anos".'],
   ['PORT-11', 'A frase "Haviam muitas pessoas na fila" está de acordo com a norma-padrão.', false, 'Haver no sentido de existir é impessoal: "Havia muitas pessoas".'],
-  ['PORT-11', 'Na frase "Seguem anexas as cópias dos documentos", a concordância está correta.', true, 'Anexo concorda com o substantivo: as cópias seguem anexas.'],
+  ['PORT-11', 'Na frase "Segue anexo as cópias dos documentos", a concordância está correta.', false, 'O verbo e o adjetivo devem concordar com "as cópias": "Seguem anexas as cópias dos documentos".'],
   ['PORT-12', 'No sentido de ver, o verbo assistir exige a preposição a: "Os servidores assistiram ao treinamento".', true, 'Assistir (ver) é transitivo indireto. No sentido de ajudar, é transitivo direto: "assistir o segurado".'],
   ['PORT-12', 'A frase "Prefiro mais atender presencialmente do que por telefone" está de acordo com a norma-padrão.', false, 'Preferir dispensa "mais" e "do que": "Prefiro atender presencialmente a atender por telefone".'],
   ['PORT-08', 'Após o Acordo Ortográfico, a palavra "ideia" deixou de levar acento gráfico.', true, 'Ditongos abertos éi e ói em paroxítonas perderam o acento: ideia, assembleia, heroico.'],
