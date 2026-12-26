@@ -1,0 +1,390 @@
+# prev-01-seguridade|Quem precisa pagar?|b
+g: Professor, um quer cirurgia, outro quer se aposentar, e a idosa nunca contribuiu. Quem precisa ter pago?
+n: Só quem quer se aposentar! A previdência exige contribuição.
+1: A seguridade tem três partes. Saúde é para todos. Assistência é para quem precisa.
+2: E previdência é para quem contribui.
+x: Existe benefício sem dinheiro garantido?
+q: Uma lei pode criar benefício sem dizer de onde vem o dinheiro?
+r: Não pode! É a regra da contrapartida.
+q: Agora, a pegadinha. Escolher quais necessidades atender é seletividade ou distributividade?
+r: Seletividade! Distributividade é proteger mais quem mais precisa.
+A Cirurgia, idosa|ou aposentadoria|Só um exige|azul
+S fo Saúde: para todos@1:saúde; fd Assistência: quem precisa@1:assistência; fc Previdência: quem contribui@2:previdência
+X Benefício sem|dinheiro garantido?@dinheiro
+O Criar benefício<br>sem fonte de custeio?|Pode|*Não pode|CF, art. 195, § 5º@contrapartida
+O Escolher o que atender é…|*Seletividade|Distributividade|Distribuir: a quem mais precisa@distributividade
+Z Saúde: todos|Assistência: quem precisa|Previdência: quem contribui
+
+# prev-02-legislacao|Qual lei vale?|d
+g: Professor, o segurado morreu em janeiro, e a lei mudou em março. Qual lei vale para a pensão?
+n: A de janeiro! Vale a lei do dia da morte.
+1: O benefício segue a lei de quando a pessoa completou os requisitos.
+2: Já a contribuição nova espera noventa dias depois da publicação da lei.
+x: E precisa esperar o ano seguinte?
+q: A contribuição para a seguridade espera virar o ano?
+r: Não espera! Só os noventa dias.
+q: Agora, a pegadinha. A lei não diz quando começa. No Brasil, são trinta ou quarenta e cinco dias?
+r: Quarenta e cinco! É a regra geral.
+A Morreu em janeiro,|a lei mudou em março|Vale a de janeiro|ok
+S fd Pensão: lei do dia da morte@1:benefício; td Súmula 340 do STJ@1:requisitos; fc Contribuição: 90 dias@2:contribuição
+X Precisa esperar|o ano seguinte?@seguinte
+O A contribuição espera<br>virar o ano?|Espera|*Não espera|CF, art. 195, § 6º@noventa
+O Lei sem data de início<br>vale depois de…|30 dias|*45 dias|LINDB, art. 1º@quarenta
+Z Pensão: lei do óbito|Contribuição: 90 dias|Sem data: 45 dias
+
+# prev-03-segurados|Diarista ou doméstica?|b
+g: Professor, Marta limpa a mesma casa três vezes por semana. Rosa vai uma vez em cada casa. É tudo igual?
+n: Não é! Marta é doméstica. Rosa é contribuinte individual.
+1: Mais de dois dias por semana, na mesma casa de família: empregada doméstica.
+2: Até dois dias: diarista, por conta própria.
+x: E o trabalhador do porto?
+q: Ele serve a vários navios, escalado pelo órgão gestor. É avulso ou empregado?
+r: Avulso! Trabalha para várias empresas, sem vínculo.
+q: Agora, a pegadinha. O síndico que só não paga o condomínio é segurado obrigatório?
+r: É! A isenção da taxa conta como pagamento.
+A 3 dias numa casa|ou 1 dia em cada?|São diferentes!|azul
+S fo Mais de 2 dias: doméstica@1:dois; to LC nº 150/2015@1:empregada; fd Até 2 dias: diarista@2:diarista; td Contribuinte individual@2:própria
+X E o trabalhador|do porto?@porto
+O Escalado pelo órgão gestor,<br>para vários navios:|*Avulso|Empregado|Várias empresas, sem vínculo@várias
+O Síndico isento da taxa<br>é segurado obrigatório?|Não é|*É|A isenção vale como pagamento@isenção
+Z Mais de 2 dias: doméstica|Porto, sem vínculo: avulso|Síndico isento contribui
+
+# prev-04-empresa|A igreja é empresa?|d
+g: Professor, uma igreja contratou uma secretária. Para a previdência, ela é empresa?
+n: É tratada como empresa! Quem usa trabalho pago tem deveres.
+1: Também entram a cooperativa, a associação, o condomínio e a embaixada estrangeira.
+2: Família que contrata babá é empregador doméstico.
+x: E precisa ter lucro?
+q: Só é empresa quem busca lucro?
+r: Não! Com lucro ou sem lucro.
+q: Agora, a pegadinha. O porteiro do condomínio é empregado ou doméstico?
+r: Empregado! Condomínio não é família.
+A Igreja contratou|uma secretária|Vale como empresa|azul
+S fd Cooperativa e associação@1:cooperativa; fd Condomínio@1:condomínio; fd Embaixada estrangeira@1:embaixada; fo Família: empregador doméstico@2:família
+X E precisa|ter lucro?@lucro
+O Só é empresa<br>quem busca lucro?|É|*Não é|Com ou sem lucro@sem
+O O porteiro do<br>condomínio é…|*Empregado|Doméstico|Condomínio não é família@família
+Z Usa trabalho pago: deveres|Lucro não importa|Doméstico: só família
+
+# prev-05-financiamento|O que entra na conta?|b
+g: Professor, Ana recebeu salário, décimo terceiro e vale-transporte. A contribuição incide sobre tudo?
+n: Não! Incide sobre salário e décimo terceiro.
+1: Vale-transporte, dado na forma da lei, fica de fora. Férias indenizadas também.
+2: O empregado paga por faixas: sete e meio, nove, doze e quatorze por cento.
+x: Então quem ganha mais paga quatorze sobre tudo?
+q: Os quatorze por cento valem para o salário inteiro?
+r: Não! Cada alíquota vale só para a sua faixa.
+q: Agora, a pegadinha. O MEI paga cinco ou onze por cento do salário mínimo?
+r: Cinco! Onze é o plano simplificado.
+A Salário, 13º e|vale-transporte|Entra tudo?|azul
+S fo Salário e 13º: entram@1:valetransporte; fc Vale-transporte: fora@1:fora; fc Férias indenizadas: fora@1:férias; ta 7,5% · 9% · 12% · 14%@2:sete
+X 14% sobre|tudo?@tudo
+O 14% valem para<br>o salário inteiro?|Valem|*Não valem|Cada faixa, a sua alíquota@faixa
+O O MEI paga sobre<br>o salário mínimo…|*5%|11%|11%: plano simplificado@onze
+Z Salário e 13º entram|Alíquota por faixa|MEI: 5% do mínimo
+
+# prev-06-prazos|Oito anos depois|d
+g: Professor, Paulo se aposentou há oito anos e achou um erro no cálculo. Ainda dá tempo?
+n: Dá! O prazo para pedir a revisão é de dez anos.
+1: Mas ele não recebe oito anos de diferença. Só os últimos cinco.
+2: Dez anos para revisar: decadência. Cinco anos para receber as parcelas: prescrição.
+x: E o INSS também tem prazo?
+q: O INSS errou a favor da pessoa, sem má-fé. Tem cinco ou dez anos para anular?
+r: Dez anos! Com má-fé, esse prazo não protege.
+q: Agora, a pegadinha. Uma criança perde as parcelas antigas pela prescrição?
+r: Não perde! Contra a criança, o prazo não corre.
+A Erro de|8 anos atrás|Ainda dá tempo!|ok
+S lc Diferença: 8 anos=não@1:oito; lo Últimos 5 anos=sim@1:cinco; fd Revisar: 10 anos@2:dez; fa Parcelas: 5 anos@2:cinco
+X E o INSS|também tem prazo?@prazo
+O O INSS tem quanto<br>para anular?|5 anos|*10 anos|Lei 8.213/1991, art. 103-A@dez
+O A criança perde<br>as parcelas antigas?|*Não perde|Perde|O prazo não corre@corre
+Z Revisão: 10 anos|Parcelas: 5 anos|Criança: sem prescrição
+
+# prev-07-crimes|Descontou e não pagou|b
+g: Professor, um empresário descontou dos empregados e não repassou. Outro escondeu empregados da folha. É o mesmo crime?
+n: Não é! O primeiro é apropriação. O segundo é sonegação.
+1: Na apropriação, ele ficou com o dinheiro que era do segurado.
+2: Na sonegação, ele escondeu informação para pagar menos.
+x: Dá para escapar da punição?
+q: Na apropriação, antes da fiscalização, basta confessar?
+r: Não basta! Tem que declarar, confessar e pagar.
+q: Agora, a pegadinha. Na sonegação, o Código Penal exige o pagamento nessa hora?
+r: Não exige! Fala em declarar e confessar.
+A Ficou com o desconto|ou escondeu?|Dois crimes!|cre
+S fc Apropriação@1:apropriação; tc Descontou e não repassou@1:dinheiro; fd Sonegação@2:sonegação; td Escondeu para pagar menos@2:escondeu
+X Dá para escapar|da punição?@punição
+O Na apropriação,<br>basta confessar?|Basta|*Não basta|Declarar, confessar e pagar@pagar
+O Na sonegação, exige<br>o pagamento?|*Não exige|Exige|CP, art. 337-A, § 1º@declarar
+Z Descontou: apropriação|Escondeu: sonegação|Apropriação: tem que pagar
+
+# prev-08-recursos|O benefício foi negado|d
+g: Professor, o INSS negou o meu benefício. Quanto tempo eu tenho para recorrer?
+n: Trinta dias! E não precisa pagar nada.
+1: O recurso vai para a Junta de Recursos, do Conselho de Recursos da Previdência.
+2: Se perder de novo, pode ir para a Câmara de Julgamento.
+x: Sou obrigada a recorrer antes de ir à Justiça?
+q: Preciso esgotar os recursos para ir ao juiz?
+r: Não precisa! Mas, em regra, precisa ter feito o pedido ao INSS.
+q: Agora, a pegadinha. Entrei na Justiça com o mesmo pedido. O recurso continua?
+r: Não continua! Vale como desistência do recurso.
+A Benefício|negado!|30 dias|ok
+S fd 1º: Junta de Recursos@1:junta; fa 2º: Câmara de Julgamento@2:câmara; fo Sem pagar para recorrer@2:julgamento
+X Recorrer antes|da Justiça?@justiça
+O Precisa esgotar os recursos<br>para ir ao juiz?|Precisa|*Não precisa|Precisa do pedido: Tema 350@pedido
+O Fui à Justiça.<br>O recurso continua?|*Não continua|Continua|Vale como desistência@desistência
+Z Recurso: 30 dias, grátis|Justiça: só pedir antes|Ação igual: fim do recurso
+
+# prev-09-beneficios|O pai tem direito?|b
+g: Professor, Roberto morreu. Deixou esposa, dois filhos menores e o pai, que ele sustentava. O pai recebe?
+n: Não recebe! A esposa e os filhos vêm primeiro.
+1: Classe um: cônjuge, companheiro e filhos. Classe dois: os pais. Classe três: os irmãos.
+2: Se existe alguém na classe de cima, a de baixo não recebe.
+x: E a esposa precisa provar que dependia dele?
+q: Na classe um, a dependência é presumida ou precisa de prova?
+r: É presumida! Pais e irmãos é que precisam provar.
+q: Agora, a pegadinha. A pensão por morte exige carência?
+r: Não exige! Mas o tempo de pensão do cônjuge pode variar.
+A Esposa, filhos|e o pai|O pai não recebe|cre
+S fo 1: cônjuge e filhos@1:cônjuge; fd 2: os pais@1:pais; fa 3: os irmãos@1:irmãos; tc Quem está acima exclui@2:cima
+X A esposa precisa|provar?@provar
+O Na classe 1,<br>a dependência é…|*Presumida|Provada|Pais e irmãos: precisam provar@irmãos
+O Pensão por morte<br>exige carência?|Exige|*Não exige|Lei 8.213/1991, art. 26@tempo
+Z Cônjuge e filhos primeiro|Pais e irmãos provam|Pensão: sem carência
+
+# prev-10-qualidade|Ainda está protegido?|d
+g: Professor, Marcos parou de contribuir há dezoito meses e ficou doente. Ainda está protegido?
+n: Pode estar! Existe o período de graça.
+1: A regra é de doze meses. Mais doze para quem já pagou mais de cento e vinte contribuições seguidas.
+2: E mais doze para quem prova o desemprego. O máximo é de trinta e seis.
+x: Marcos pagou sete anos e está desempregado.
+q: Ele tem doze ou vinte e quatro meses?
+r: Vinte e quatro! Doze da regra e doze do desemprego.
+q: Agora, a pegadinha. E quem contribui como facultativo?
+r: Só seis meses! O prazo dele é menor.
+A Parou há|18 meses|Período de graça!|ok
+S lo Regra geral=12 meses@1:doze; la Mais de 120 contribuições=+ 12@1:cento; ld Prova o desemprego=+ 12@2:desemprego; lc Máximo=36 meses@2:máximo
+X 7 anos pagos,|desempregado@desempregado
+O Marcos tem…|12 meses|*24 meses|12 + 12 do desemprego@desemprego
+O E o facultativo?|*6 meses|12 meses|O prazo é menor@menor
+Z Regra: 12 meses|Desemprego: mais 12|Facultativo: 6 meses
+
+# prev-11-servicos|Mudar de função|b
+g: Professor, o pedreiro não pode mais carregar peso. O INSS paga para sempre?
+n: Não é o primeiro caminho! Ele vai para a reabilitação profissional.
+1: A reabilitação prepara a pessoa para outro trabalho. Pode incluir prótese e transporte.
+2: Enquanto isso, o benefício continua.
+x: Ele pode recusar?
+q: Se ele não participar, o benefício pode ser suspenso?
+r: Pode! Participar é um dever.
+q: Agora, a pegadinha. Ele é obrigado a fazer cirurgia?
+r: Não é! Nem cirurgia, nem transfusão de sangue.
+A Não pode mais|carregar peso|Reabilitação!|ok
+S fo Prepara para outro trabalho@1:trabalho; fd Prótese e transporte@1:prótese; fa O benefício continua@2:continua
+X Ele pode|recusar?@recusar
+O Não participou.<br>O benefício…|*Pode parar|Continua|Participar é um dever@dever
+O É obrigado a<br>fazer cirurgia?|É|*Não é|Nem transfusão de sangue@transfusão
+Z Reabilitar: novo trabalho|Participar é dever|Cirurgia não é obrigatória
+
+# prev-12-especiais|Pensão ou BPC?|d
+g: Professor, a criança nasceu com deficiência pelo vírus Zika. A família tem que escolher um benefício só?
+n: Não tem mais! A regra mudou em dois mil e vinte e cinco.
+1: Hoje, a lei dá uma pensão especial, mensal e para toda a vida, no valor do teto do INSS.
+2: Ela pode ser somada ao benefício assistencial de um salário mínimo.
+x: E as vítimas da talidomida?
+q: A pensão da talidomida passa para os herdeiros?
+r: Não passa! É para toda a vida, mas só da vítima.
+q: Agora, a pegadinha. O soldado da borracha recebe um ou dois salários mínimos?
+r: Dois! E pode passar ao dependente carente.
+A Zika: precisa|escolher um só?|Não precisa!|ok
+S fo Pensão especial: vida toda@1:pensão; to No valor do teto do INSS@1:teto; fd Soma com o BPC@2:somada
+X E as vítimas|da talidomida?@talidomida
+O A pensão da talidomida<br>passa aos herdeiros?|Passa|*Não passa|Vitalícia, só da vítima@vítima
+O Soldado da borracha:|1 salário|*2 salários|Passa ao dependente carente@dependente
+Z Zika: soma com o BPC|Talidomida: só da vítima|Borracha: 2 salários
+
+# prev-13-defeso|O pescador e a pensão|b
+g: Professor, seu Zé é pescador e recebe pensão por morte. Ele perde o seguro-defeso?
+n: Não perde! A pensão por morte pode acumular.
+1: O seguro-defeso paga um salário mínimo por mês, enquanto a pesca está proibida.
+2: O dinheiro vem do Fundo de Amparo ao Trabalhador, e não da previdência.
+x: E onde ele pede hoje?
+q: Quem recebe o pedido hoje: o INSS ou o Ministério do Trabalho?
+r: O Ministério do Trabalho! A lei mudou em dois mil e vinte e cinco.
+q: Agora, a pegadinha. Quem tem outro emprego recebe o defeso?
+r: Não recebe! Precisa viver só da pesca.
+A Pescador com|pensão por morte|Pode acumular!|ok
+S fo 1 salário mínimo por mês@1:salário; fd Enquanto a pesca é proibida@1:proibida; fa Dinheiro do FAT@2:fundo
+X Onde ele|pede hoje?@hoje
+O Quem recebe<br>o pedido hoje?|INSS|*Ministério do Trabalho|Lei 15.265/2025@lei
+O Tem outro emprego.<br>Recebe o defeso?|*Não recebe|Recebe|Precisa viver só da pesca@pesca
+Z Pensão por morte acumula|Paga: FAT|Pede: Ministério do Trabalho
+
+# prev-14-loas|Os dois podem receber?|d
+g: Professor, dona Ana já recebe o benefício de um salário mínimo. O marido dela, de sessenta e sete anos, pode pedir também?
+n: Pode! O benefício dela não entra na conta da renda.
+1: O BPC é para o idoso de sessenta e cinco anos ou mais, e para a pessoa com deficiência.
+2: A renda por pessoa deve ser de até um quarto do salário mínimo. Não precisa ter contribuído.
+x: Tem décimo terceiro?
+q: O BPC paga décimo terceiro?
+r: Não paga! E também não deixa pensão.
+q: Agora, a pegadinha. A deficiência precisa durar no mínimo um ou dois anos?
+r: Dois anos! É o impedimento de longo prazo.
+A Ela já recebe.|Ele pode pedir?|Pode!|ok
+S fd Idoso: 65 anos ou mais@1:idoso; fd Pessoa com deficiência@1:deficiência; fo Renda: até 1/4 do mínimo@2:renda; to Sem contribuição@2:contribuído
+X Tem|décimo terceiro?@terceiro
+O O BPC paga 13º?|Paga|*Não paga|Nem deixa pensão@pensão
+O O impedimento dura<br>no mínimo…|1 ano|*2 anos|Longo prazo: Lei 8.742/1993@longo
+Z 65 anos ou deficiência|Renda: até 1/4 do mínimo|Sem 13º e sem pensão
+
+# prev-15-regimes|Perdeu os dez anos?|b
+g: Professor, Carla trabalhou dez anos na empresa e virou servidora. Ela perde esse tempo?
+n: Não perde! O tempo vai com ela. É a contagem recíproca.
+1: Ela pede a certidão no INSS, que é o regime de origem. Depois, entrega no órgão público.
+2: Os dois regimes acertam o dinheiro entre si.
+x: E se ela trabalhou nos dois ao mesmo tempo?
+q: O mesmo período pode ser contado em dobro?
+r: Não pode! Cada mês conta uma vez só.
+q: Agora, a pegadinha. Quem só tem cargo em comissão vai para o regime próprio?
+r: Não vai! Fica no Regime Geral, do INSS.
+A 10 anos na empresa,|agora é servidora|O tempo conta!|ok
+S fd Certidão no INSS@1:certidão; fa Entrega no órgão público@1:entrega; fo Os regimes acertam as contas@2:dinheiro
+X Trabalhou nos dois|ao mesmo tempo?@mesmo
+O O período pode<br>contar em dobro?|*Não pode|Pode|Cada mês, uma vez só@mês
+O Só cargo em comissão:<br>qual regime?|Próprio|*Geral (INSS)|CF, art. 40, § 13@geral
+Z O tempo vai junto|Certidão: regime de origem|Comissão: Regime Geral
+
+# prev-16-reforma|Os caminhos da reforma|d
+g: Professor, quem já tinha tudo pronto antes da reforma perdeu o direito?
+n: Não perdeu! É direito adquirido. Pode pedir a qualquer tempo.
+1: Quem começou depois segue a regra nova: mulher, sessenta e dois anos. Homem, sessenta e cinco.
+2: Quem estava no meio do caminho usa uma regra de transição. São cinco opções.
+x: E os pontos?
+q: Na regra dos pontos, somamos idade com tempo ou com salário?
+r: Com tempo de contribuição! O total exigido sobe um ponto por ano.
+q: Agora, a pegadinha. O pedágio de cinquenta por cento exige idade mínima?
+r: Não exige! Quem exige é o de cem por cento.
+A Tudo pronto antes|de 13/11/2019|Direito adquirido|ok
+S lc Mulher=62 anos@1:sessenta; ld Homem=65 anos@1:homem; fo No meio do caminho: transição@2:transição; to 5 opções@2:cinco
+X E os|pontos?@pontos
+O Pontos: idade mais…|Salário|*Tempo|Sobe 1 ponto por ano@ponto
+O O pedágio de 50%<br>exige idade mínima?|*Não exige|Exige|O de 100% exige: 57 e 60@cem
+Z Pronto antes: vale a antiga|Nova: 62 e 65 anos|Pontos: idade + tempo
+
+# prev-17-lc142|Vinte e quatro anos|b
+g: Professor, Paula tem deficiência moderada e vinte e quatro anos de contribuição. Já pode se aposentar?
+n: Pode! E não precisa de idade mínima.
+1: Para a mulher: grave, vinte anos. Moderada, vinte e quatro. Leve, vinte e oito.
+2: Para o homem, some cinco anos em cada uma.
+x: E por idade?
+q: Por idade, a mulher com deficiência se aposenta com cinquenta e cinco ou sessenta anos?
+r: Cinquenta e cinco! Sessenta é a idade do homem.
+q: Agora, a pegadinha. Na regra por idade, o grau da deficiência importa?
+r: Não importa! Vale para qualquer grau.
+A Moderada,|24 anos pagos|Já pode!|ok
+S lo Mulher, grave=20 anos@1:grave; lo Mulher, moderada=24 anos@1:moderada; lo Mulher, leve=28 anos@1:leve; ld Homem=+ 5 anos@2:homem
+X E por|idade?@idade
+O Por idade, a mulher<br>se aposenta com…|*55 anos|60 anos|60 é a do homem@homem
+O Por idade,<br>o grau importa?|Importa|*Não importa|Vale qualquer grau@qualquer
+Z Mulher: 20, 24, 28|Homem: 25, 29, 33|Por tempo: sem idade mínima
+
+# prev-18-lei8212|Onze por cento da nota|d
+g: Professor, a escola contratou uma empresa de limpeza. A nota é de dez mil reais. Paga tudo a ela?
+n: Não! Guarda onze por cento: mil e cem reais.
+1: É a retenção. A escola recolhe esse valor em nome da empresa de limpeza.
+2: Vale para a cessão de mão de obra, quando os empregados ficam à disposição de quem contrata.
+x: E a empresa de limpeza perde o dinheiro?
+q: Ela pode descontar esse valor do que deve?
+r: Pode! Compensa ou pede a restituição.
+q: Agora, a pegadinha. No mesmo grupo de empresas, uma responde pela dívida da outra?
+r: Responde! É a solidariedade.
+A Nota de|R$ 10.000|Retém 11%|cre
+S la Nota=R$ 10.000@1:retenção; lc Retenção: 11%=− R$ 1.100@1:valor; lo A empresa recebe=R$ 8.900@1:limpeza; fd Empregados à disposição@2:disposição
+X A empresa perde|o dinheiro?@dinheiro
+O Ela pode descontar<br>do que deve?|Não pode|*Pode|Compensa ou restitui@compensa
+O No mesmo grupo,<br>uma responde pela outra?|*Responde|Não responde|É a solidariedade@solidariedade
+Z Mão de obra: retém 11%|A prestadora compensa|Mesmo grupo: solidário
+
+# prev-19-lei8213|O chefe não fez a CAT|b
+g: Professor, Lia caiu na escada da empresa, e o chefe não quis fazer a CAT. Ela perde a proteção?
+n: Não perde! Outras pessoas podem fazer.
+1: Pode ser a própria Lia, o sindicato, o médico, o dependente ou uma autoridade pública.
+2: E a empresa ainda pode levar multa.
+x: E acidente no caminho de casa?
+q: Caiu indo de casa para o trabalho. É tratado como acidente do trabalho?
+r: É! É o acidente de trajeto.
+q: Agora, a pegadinha. Depois do auxílio acidentário, a estabilidade é de seis ou doze meses?
+r: Doze meses! No mínimo.
+A O chefe não|fez a CAT|Outros podem!|ok
+S fo A própria Lia@1:lia; fo Sindicato ou médico@1:sindicato; fo Dependente ou autoridade@1:dependente; fc Empresa: multa@2:multa
+X E no caminho|de casa?@casa
+O Caiu indo trabalhar.<br>É acidente do trabalho?|*É|Não é|Acidente de trajeto@trajeto
+O Estabilidade depois<br>do auxílio:|6 meses|*12 meses|Lei 8.213/1991, art. 118@doze
+Z CAT: outros também fazem|Trajeto conta|Estabilidade: 12 meses
+
+# prev-20-regulamento|Pagou tudo atrasado|d
+g: Professor, Rafael trabalha por conta própria. Começou em janeiro, mas só pagou em dia em maio. A carência conta desde quando?
+n: Desde maio! Conta do primeiro pagamento em dia.
+1: Os meses atrasados, pagos depois, não entram na carência.
+2: Com o empregado é diferente. Quem recolhe é o patrão, e o atraso dele não prejudica.
+x: E o auxílio, começa quando?
+q: Para o empregado, o INSS paga a partir do décimo sexto dia ou do primeiro?
+r: Do décimo sexto! Os primeiros quinze são da empresa.
+q: Agora, a pegadinha. A doença já existia antes de entrar no INSS. Nunca dá direito?
+r: Pode dar, se ela piorou depois!
+A Janeiro atrasado,|maio em dia|Conta de maio!|cre
+S fc Meses atrasados: não contam@1:atrasados; fo Primeiro em dia: começa@1:carência; fd Empregado: o patrão recolhe@2:patrão
+X E o auxílio,|começa quando?@quando
+O Para o empregado,<br>o INSS paga desde o…|1º dia|*16º dia|Os 15 primeiros: empresa@quinze
+O Doença anterior:<br>nunca dá direito?|Nunca|*Pode dar|Se piorou depois@piorou
+Z Autônomo: 1º em dia|Empregado: não se prejudica|INSS: do 16º dia
+
+# prev-21-in128|Completou no caminho|b
+g: Professor, Dora pediu a aposentadoria faltando dois meses. A análise demorou, e ela completou o tempo. O INSS nega?
+n: Não deve negar! Pode mudar a data do pedido.
+1: Isso é a reafirmação da data de entrada do requerimento. Dora precisa concordar.
+2: E o servidor deve oferecer o melhor benefício a que ela tem direito.
+x: E se faltar documento?
+q: O INSS pode recusar o protocolo porque falta papel?
+r: Não pode! Registra o pedido e manda uma carta de exigência.
+q: Agora, a pegadinha. Só testemunha prova tempo de contribuição?
+r: Em regra, não! Precisa de um começo de prova em documento.
+A Faltavam 2 meses,|e ela completou|Muda a data!|ok
+S fo Reafirmação da data@1:reafirmação; to Dora precisa concordar@1:concordar; fd O melhor benefício@2:melhor
+X E se faltar|documento?@documento
+O Falta papel: pode<br>recusar o protocolo?|*Não pode|Pode|Carta de exigência: 30 dias@carta
+O Só testemunha<br>prova o tempo?|Prova|*Não prova|Precisa de documento@documento
+Z Completou depois: muda a data|Falta papel: exigência|Testemunha sozinha não basta
+
+# prev-22-servidor|A carta difícil|d
+g: Professor, dona Cida recebeu uma carta cheia de termos difíceis. Achou que perdeu o benefício. O que o servidor faz?
+n: Explica com palavras simples! Falta só um documento.
+1: Diga o que falta, onde conseguir e até quando. E confirme se ela entendeu.
+2: Não prometa resultado. Informe os caminhos.
+x: E quem não usa internet?
+q: O servidor pode dizer: só atendemos pelo aplicativo?
+r: Não! Precisa oferecer outro caminho a quem tem dificuldade.
+q: Agora, a pegadinha. A ouvidoria pode exigir o motivo da reclamação?
+r: Não pode! A lei proíbe essa exigência.
+A Carta com|termos difíceis|Fale simples!|ok
+S fd O que falta@1:falta; fd Onde conseguir@1:conseguir; fd Até quando@1:quando; fo Ela entendeu?@1:entendeu; fc Não prometa resultado@2:prometa
+X E quem não|usa internet?@internet
+O “Só atendemos<br>pelo aplicativo”?|Pode|*Não pode|Ofereça outro caminho@caminho
+O A ouvidoria pode<br>exigir o motivo?|*Não pode|Pode|Lei 13.460/2017@lei
+Z Palavra simples|Outro caminho além do digital|Ouvidoria: sem exigir motivo
+
+# prev-23-qvt|Ginástica resolve?|b
+g: Professor, a equipe tem meta impossível e briga todo dia. O chefe trouxe ginástica uma vez por semana. Resolveu?
+n: Não resolveu! A causa continua lá.
+1: Prevenção primária muda a causa: a meta, a equipe e o ritmo.
+2: A secundária ajuda a lidar cedo com o problema. A terciária trata e apoia a volta.
+x: E o esgotamento?
+q: A síndrome do esgotamento vem de qualquer tristeza ou do estresse crônico no trabalho?
+r: Do estresse crônico no trabalho! É um fenômeno ocupacional.
+q: Agora, a pegadinha. Cobrar uma meta possível, com respeito, é assédio moral?
+r: Não é! Assédio humilha ou isola.
+A Meta impossível|e ginástica|Não resolve!|cre
+S fo Primária: muda a causa@1:primária; fd Secundária: ajuda cedo@2:secundária; fa Terciária: trata e apoia@2:terciária
+X E o|esgotamento?@esgotamento
+O O esgotamento vem…|De qualquer tristeza|*Do estresse no trabalho|Fenômeno ocupacional@ocupacional
+O Cobrar meta possível,<br>com respeito, é assédio?|*Não é|É|Assédio humilha ou isola@humilha
+Z Primeiro, mude a causa|Esgotamento vem do trabalho|Cobrar com respeito pode
