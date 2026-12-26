@@ -2,6 +2,7 @@
 
 Gera as falas (roteiros.json, lido por gravar.py) e as cenas (src/videoaulas/<lote>.js).
 Uso: python3 scripts/videoaula/montar.py [lote ...]     (sem lote: todos)
+--rascunho grava as cenas em videos/rascunho/ (fora do app e do git): use enquanto a voz não estiver gravada.
 
 Formato de cada vídeo, uma linha por item:
   # id|título|b ou d        dupla: b = beto e lara; d = davi e maya
@@ -17,9 +18,16 @@ Formato de cada vídeo, uma linha por item:
 import json, os, re, sys
 AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(os.path.dirname(AQUI))
 CORES = {'a': 'azul', 'd': 'deb', 'c': 'cre', 'o': 'ok'}
-MATERIAS = {'rlm': 'Raciocínio Lógico', 'port': 'Português', 'est': 'Estatística', 'adm': 'Administrativo', 'gest': 'Gestão', 'igual': 'Igualdade', 'ltba': 'Tributos da Bahia', 'ti': 'Informática', 'prev': 'Previdenciário', 'info': 'Informática'}
+# Matéria que aparece no canto do vídeo, pelo começo do id da aula.
+MATERIAS = {'port': 'Português', 'rlm': 'Raciocínio Lógico', 'mat': 'Matemática', 'est': 'Estatística', 'ing': 'Inglês', 'info': 'Informática', 'ti': 'Tecnologia', 'dados': 'Dados e IA', 'etic': 'Ética',
+  'prev': 'Previdenciário', 'const': 'Constitucional', 'dcon': 'Constitucional', 'adm': 'Administrativo', 'dadm': 'Administrativo', 'dpen': 'Penal', 'dpm': 'Penal Militar', 'dhum': 'Direitos Humanos', 'igua': 'Igualdade',
+  'trib': 'Tributário', 'ltri': 'Tributos federais', 'adua': 'Aduaneiro', 'comex': 'Comércio Exterior', 'aud': 'Auditoria', 'cont': 'Contabilidade', 'gest': 'Administração', 'adp': 'Adm. Pública', 'fin': 'Finanças', 'econ': 'Economia',
+  'hist': 'História', 'geog': 'Geografia', 'atua': 'Atualidades', 'cnat': 'Ciências', 'lsau': 'Leg. da Saúde', 'odg': 'Odontologia', 'cden': 'Odontologia', 'cgmed': 'Medicina', 'clin': 'Clínica Médica', 'emer': 'Emergência',
+  'odpe': 'Odontopediatria', 'endt': 'Endodontia', 'urol': 'Urologia', 'gine': 'Ginecologia', 'gast': 'Gastro', 'derm': 'Dermatologia', 'psiq': 'Psiquiatria', 'endc': 'Endocrinologia', 'ofta': 'Oftalmologia'}
 # Como se fala (a legenda mostra a escrita normal).
 DITO = {'ICMS': 'í-cê-ême-ésse', 'IPVA': 'í-pê-vê-á', 'ITD': 'í-tê-dê', 'Sepromi': 'Seprômi', 'Seppir': 'Sepír', 'Herzberg': 'Rértsberg', 'Maslow': 'Máslou', 'caput': 'cáput', 'INSS': 'í-ene-ésse-ésse', 'CAT': 'cát', 'MEI': 'méi'}
+# Palavras estrangeiras escritas como um brasileiro lê: a voz não muda de língua no meio da frase.
+DITO |= {'BPC': 'bê-pê-cê', 'CPF': 'cê-pê-éfe', 'CNPJ': 'cê-ene-pê-jóta', 'PIB': 'píbi', 'URV': 'u-érre-vê', 'STJ': 'ésse-tê-jóta', 'STF': 'ésse-tê-éfe', 'OSCIP': 'oscípi', 'ONU': 'ônu', 'COP': 'cópi', 'CIF': 'cífi', 'FOB': 'fóbi', 'Recof': 'recófi', 'DNS': 'dê-ene-ésse', 'DHCP': 'dê-agá-cê-pê', 'SMTP': 'ésse-ême-tê-pê', 'POP': 'pópi', 'IMAP': 'imápi', 'SQL': 'ésse-quê-éle', 'NoSQL': 'nou-ésse-quê-éle', 'RAM': 'rã', 'PSA': 'pê-ésse-á', 'HPV': 'agá-pê-vê', 'TSH': 'tê-ésse-agá', 'pH': 'pê-agá', 'Backup': 'Becápi', 'backup': 'becápi', 'Web': 'Uébi', 'phishing': 'fíchin', 'Worm': 'Uôrmi', 'Shift': 'Chífti', 'Delete': 'Delíti', 'delete': 'delíti', 'Windows': 'Uíndous', 'Word': 'Uôrdi', 'Control': 'Contrôu', 'Linux': 'Línucs', 'Cide': 'Cídi', 'drawback': 'dróu-béqui', 'antidumping': 'antidâmpin', 'dumping': 'dâmpin', 'trading': 'trêidin', 'Hedge': 'Rédji', 'nudge': 'nâdji', 'kit': 'quíti', 'link': 'línqui', 'Parquet': 'Parquê', 'Git': 'Guíti', 'GitHub': 'Guíti-râbi', 'Python': 'Páiton', 'where': 'uér', 'having': 'révin', 'Taylor': 'Têilor', 'Mayo': 'Mêio', 'Fayol': 'Faiól', 'Weber': 'Vêber', 'Smith': 'Smíti', 'Kennedy': 'Quénedi', 'Greenwich': 'Grínuitch', 'Unesco': 'Unésco', 'Crohn': 'Crôn', 'Giffen': 'Guífen', 'Guillain-Barré': 'Guilã-Barrê', 'must': 'mâsti', 'Must': 'Mâsti', 'should': 'xúdi', 'Should': 'Xúdi', 'may': 'mêi', 'May': 'Mêi', 'Can': 'Quén', 'can': 'quén', "Mustn't": 'Mâssenti', "don't": 'dounti', 'Whose': 'Rúz', 'Hardly': 'Rárdli', 'however': 'rauéver', 'However': 'Rauéver', 'therefore': 'dérfor', 'Therefore': 'Dérfor', 'Moreover': 'Morôuver', 'eventually': 'ivéntuali', 'Eventually': 'Ivéntuali', 'actually': 'ákituali', 'Actually': 'Ákituali', 'currently': 'cârrentli', 'duty': 'diúti', 'always': 'óueis', 'sometimes': 'sâmtaims', 'they': 'dêi', 'it': 'íti', 'this': 'díss', 'pretend': 'priténdi', 'Pretend': 'Priténdi', 'Push': 'Púchi', 'Attend': 'Aténdi', 'Unless': 'Anléss', 'solved': 'sólvidi', 'was': 'uóz', 'Was': 'Uóz', 'information': 'informêichon', 'Information': 'Informêichon', 'hour': 'áuer', 'importer': 'impórter', 'paid': 'pêidi', 'team': 'tími', 'The': 'Dâ', 'He': 'Rí', 'go': 'gôu', 'is': 'iz'}
 erros = []
 
 
@@ -89,9 +97,9 @@ def video(bloco, materia):
         if tipo == 'A':
             for x in p[:2]:
                 if largura(x, 84) > 880: erros.append(f'{vid}: abertura comprida: {x}')
-            tam = min(190, int(860 / (len(p[2]) * 0.425)), 190)
+            tam = min(190, int(860 / (len(p[2]) * 0.5)), 190)
             atos.append({'de': 'gancho', 'itens': [['t', 130, 84, 'azul', p[0], 'gancho'], ['t', 270, 84, 'cre' if p[3] != 'cre' else 'deb', p[1], 'gancho'], ['t', 450, tam, p[3], p[2], 'nao']]})
-        elif tipo == 'S': atos.append(tela(corpo.split(';'), falas, vid))
+        elif tipo == 'S': atos.append(tela(re.split(r';\s+', corpo), falas, vid))
         elif tipo == 'X':
             b, w = p[1].rsplit('@', 1); atos.append({'de': 'ex', 'itens': [['t', 180, min(90, int(860 / (len(p[0]) * .425))), 'azul', p[0], 'ex'], ['t', 320, min(90, int(860 / (len(b) * .425))), 'cre', b, acha(falas, f'ex:{w}', vid)]]})
         elif tipo == 'O':
@@ -118,19 +126,20 @@ def video(bloco, materia):
 
 
 def main():
-    caminho = os.path.join(AQUI, 'roteiros.json'); roteiros = json.load(open(caminho, encoding='utf-8'))
-    lotes = sys.argv[1:] or sorted(f[:-4] for f in os.listdir(os.path.join(AQUI, 'roteiros')) if f.endswith('.txt')); saidas = {}
+    caminho = os.path.join(AQUI, 'roteiros.json'); roteiros = json.load(open(caminho, encoding='utf-8')) if os.path.exists(caminho) else {}
+    lotes = [a for a in sys.argv[1:] if not a.startswith('--')] or sorted(f[:-4] for f in os.listdir(os.path.join(AQUI, 'roteiros')) if f.endswith('.txt')); saidas = {}
     for lote in lotes:
         blocos = re.split(r'\n(?=# )', '\n' + open(os.path.join(AQUI, 'roteiros', lote + '.txt'), encoding='utf-8').read())
         cenas = {}
         for b in blocos:
             if not b.strip(): continue
-            vid, roteiro, cena = video(b.strip()[2:], MATERIAS[lote]); roteiros[vid] = roteiro; cenas[vid] = cena
+            vid, roteiro, cena = video(b.strip()[2:], MATERIAS[re.sub('^cfoa-', '', b.strip()[2:]).split('-')[0]]); roteiros[vid] = roteiro; cenas[vid] = cena
         saidas[lote] = cenas
     if erros: print('\n'.join(erros)); sys.exit(f'{len(erros)} erro(s): nada foi gravado.')
     json.dump(roteiros, open(caminho, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    destino = os.path.join(RAIZ, *(('videos', 'rascunho') if '--rascunho' in sys.argv else ('src', 'videoaulas'))); os.makedirs(destino, exist_ok=True)
     for lote, cenas in saidas.items():
-        with open(os.path.join(RAIZ, 'src', 'videoaulas', lote + '.js'), 'w', encoding='utf-8') as s:
+        with open(os.path.join(destino, lote + '.js'), 'w', encoding='utf-8') as s:
             s.write(f'// Gerado por scripts/videoaula/montar.py a partir de roteiros/{lote}.txt. Não editar à mão.\nexport const ATOS = {{\n')
             for vid, c in cenas.items(): s.write(f'  {json.dumps(vid)}: {json.dumps(c, ensure_ascii=False, separators=(",", ":"))},\n')
             s.write('};\n')

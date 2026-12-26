@@ -1,0 +1,288 @@
+# port-05-inss|O que o texto faz?|b
+g: Professor, o cartaz descreve o posto e também manda pegar a senha. Que tipo de texto é esse?
+n: Os dois! Olhe o que cada trecho faz.
+1: Contar fatos é narrar. Dizer como algo é, é descrever. Mandar ou orientar é o tipo injuntivo.
+2: Explicar é expor. Defender uma ideia é argumentar.
+x: E carta, bula e notícia?
+q: Notícia e bula são tipos ou gêneros de texto?
+r: Gêneros! É o formato que usamos na vida real.
+q: Agora, a pegadinha. Uma frase descritiva muda o tipo do texto inteiro?
+r: Não muda! Vale o que predomina.
+A O cartaz descreve|e também manda|São dois tipos!|azul
+S fd Narrar: contar fatos@1:contar; fc Descrever: como é@1:descrever; fo Injuntivo: orientar@1:orientar; fa Argumentar: defender@2:defender
+X E carta, bula|e notícia?@notícia
+O Notícia e bula são…|Tipos|*Gêneros|Formato da vida real@formato
+O Uma frase muda o tipo<br>do texto todo?|Muda|*Não muda|Vale o que predomina@predomina
+Z Tipo: o que o texto faz|Gênero: o formato|Vale o que predomina
+
+# port-07-inss|Tem hífen ou não?|d
+g: Professor, autoatendimento tem hífen?
+n: Não tem! As letras do encontro são diferentes: o e a.
+1: Vogais diferentes se juntam: autoatendimento. Vogais iguais se separam: micro-ondas.
+2: E antes de h, use hífen: anti-higiênico.
+x: E mandato ou mandado?
+q: A ordem do juiz é mandado ou mandato?
+r: Mandado! Mandato é o tempo no cargo.
+q: Agora, a pegadinha. Deferir um pedido é conceder ou adiar?
+r: Conceder! Adiar é diferir.
+A Autoatendimento|ou auto-atendimento?|Sem hífen!|ok
+S fo Diferentes: autoatendimento@1:diferentes; fd Iguais: micro-ondas@1:iguais; fc Antes de H: anti-higiênico@2:hífen
+X Mandato|ou mandado?@mandado
+O Ordem do juiz é…|*Mandado|Mandato|Mandato: tempo no cargo@tempo
+O Deferir é…|*Conceder|Adiar|Adiar é diferir@adiar
+Z Diferentes: junta|Iguais: hífen|Mandado: ordem
+
+# port-08-inss|Público ou publico?|b
+g: Professor, público e publico têm as mesmas letras. O que muda?
+n: A sílaba forte! E o acento mostra onde ela está.
+1: Forte na última: oxítona. Na penúltima: paroxítona. Na antepenúltima: proparoxítona.
+2: Toda proparoxítona leva acento: público, médico, prática.
+x: E as outras?
+q: Item e itens levam acento?
+r: Não levam! Paroxítona terminada em em, ou em ens, fica sem acento.
+q: Agora, a pegadinha. Voo e leem ainda têm acento?
+r: Não têm mais! O acordo ortográfico tirou.
+A Público|ou publico?|A sílaba forte muda|azul
+S fd Última: oxítona@1:última; fc Penúltima: paroxítona@1:penúltima; fo 3ª do fim: proparoxítona@1:antepenúltima; to Proparoxítona: sempre com acento@2:acento
+X E as|outras?@outras
+O Item e itens<br>levam acento?|*Não levam|Levam|Terminam em -em e -ens@terminada
+O Voo e leem<br>têm acento?|Têm|*Não têm|O acordo tirou@acordo
+Z Ache a sílaba forte|Proparoxítona: sempre|Voo, leem: sem acento
+
+# port-10-inss|A vírgula muda quem chegou|d
+g: Professor, os pedidos que chegaram hoje serão lidos. Se eu puser vírgulas, muda o sentido?
+n: Muda! A vírgula decide se são alguns ou todos.
+1: Sem vírgula, só os pedidos de hoje serão lidos. É a oração restritiva.
+2: Com duas vírgulas, todos chegaram hoje, e todos serão lidos. É a explicativa.
+x: Posso trocar vírgula por travessão?
+q: Troquei as duas vírgulas por dois travessões. Continua certo?
+r: Continua! Mas troque as duas, e não só uma.
+q: Agora, a pegadinha. Vai vírgula entre o sujeito e o verbo?
+r: Não vai! O sujeito fica junto do verbo.
+A Com vírgula|ou sem vírgula?|Muda o sentido!|cre
+S fd Sem vírgula: só alguns@1:só; td Restritiva@1:restritiva; fc Com vírgulas: todos@2:todos; tc Explicativa@2:explicativa
+X Vírgula|por travessão?@travessão
+O Duas vírgulas por<br>dois travessões?|*Certo|Errado|Troque sempre as duas@duas
+O Vírgula entre<br>sujeito e verbo?|*Não vai|Vai|Sujeito junto do verbo@junto
+Z Sem vírgula: alguns|Com vírgulas: todos|Sujeito e verbo: juntos
+
+# port-11-inss|Falta ou faltam?|b
+g: Professor, no aviso está assim: falta duas assinaturas. Está certo?
+n: Está errado! O certo é: faltam duas assinaturas.
+1: Pergunte: o que está faltando? Duas assinaturas. Esse é o sujeito, e está no plural.
+2: O sujeito pode vir depois do verbo. A regra é a mesma.
+x: E menas pessoas?
+q: Existe a palavra menas?
+r: Não existe! Menos nunca muda: menos pessoas.
+q: Agora, a pegadinha. A lista de nomes chegou, ou chegaram?
+r: Chegou! O centro do sujeito é lista.
+A Falta|duas assinaturas?|Faltam!|ok
+S fd O que falta?@1:faltando; to Duas assinaturas: plural@1:plural; fc Sujeito depois do verbo@2:depois; tc A regra é a mesma@2:mesma
+X E menas|pessoas?@pessoas
+O A palavra “menas”…|*Não existe|Existe|Menos nunca muda@menos
+O A lista de nomes…|*Chegou|Chegaram|O centro é “lista”@lista
+Z Ache o sujeito|Olhe o centro dele|Menos nunca muda
+
+# port-12-inss|Quem precisa, precisa…|d
+g: Professor, por que escrevo necessita de apoio, mas necessário à equipe?
+n: Porque cada palavra pede o seu complemento. Isso é regência.
+1: Pergunte ao verbo. Quem precisa, precisa de algo. Quem obedece, obedece a alguém.
+2: O nome também pede: necessário a alguém, capaz de algo.
+x: E quando vem a palavra que?
+q: Eu me referi ao prazo. É o prazo que me referi, ou a que me referi?
+r: A que me referi! A preposição do verbo continua.
+q: Agora, a pegadinha. Obedeça as normas. Falta a crase?
+r: Falta! Quem obedece, obedece a. O certo é: às normas.
+A Necessita de|necessário a|Isso é regência|azul
+S fd Precisar de algo@1:precisa; fc Obedecer a alguém@1:obedece; fo Necessário a, capaz de@2:necessário
+X E quando vem|a palavra “que”?@que
+O O prazo…|que me referi|*a que me referi|A preposição continua@preposição
+O Obedeça ___ normas|as|*às|Quem obedece, obedece a@obedece
+Z Pergunte ao verbo|Guarde a preposição|Obedecer às normas
+
+# port-13-inss|Como fechar o ofício?|b
+g: Professor, vou mandar um ofício para o chefe do meu chefe. Como eu termino?
+n: Com respeitosamente! É para autoridade superior à sua.
+1: Para quem é do mesmo nível, ou abaixo, use atenciosamente.
+2: Diga logo o que você pede. Texto oficial é claro, curto e formal.
+x: Formal é usar palavra difícil?
+q: No ofício, devo trocar palavra simples por palavra difícil?
+r: Não deve! Formalidade é respeito e clareza.
+q: Agora, a pegadinha. O memorando ainda é um documento separado?
+r: Não é! No manual atual, tudo é ofício.
+A Ofício para|autoridade superior|Respeitosamente|ok
+S fd Superior: respeitosamente@1:mesmo; fc Igual ou abaixo:@1:abaixo; tc Atenciosamente@1:atenciosamente; fo Claro, curto e formal@2:claro
+X Formal é|palavra difícil?@difícil
+O Usar palavra difícil<br>no ofício?|Deve|*Não deve|Formal é claro@clareza
+O O memorando ainda<br>é separado?|*Não é|É|Hoje, tudo é ofício@ofício
+Z Superior: respeitosamente|Demais: atenciosamente|Memorando virou ofício
+
+# etic-01-conduta|Passa o amigo na frente?|d
+g: Professor, a chefe pediu para eu passar o processo de um amigo na frente. Eu obedeço?
+n: Não! Isso usa a função pública para favorecer alguém.
+1: Resista à pressão e denuncie. É dever do servidor.
+2: Prioridade que está na lei é outra coisa. Essa, você respeita.
+x: E quem apura?
+q: A comissão de ética pode aplicar censura ou demissão?
+r: Censura! Demitir exige processo disciplinar, com outra autoridade.
+q: Agora, a pegadinha. O servidor investigado pode ver os autos?
+r: Pode! Ele tem direito de se defender.
+A Passar o amigo|na frente?|Não obedeça!|cre
+S fc Resista à pressão@1:resista; fd Denuncie@1:denuncie; fo Prioridade da lei: respeite@2:prioridade
+X E quem|apura?@apura
+O A comissão de ética<br>aplica…|*Censura|Demissão|Demitir: processo disciplinar@demitir
+O Investigado pode ver<br>os autos?|*Pode|Não pode|Direito de defesa@defender
+Z Favor a amigo: não|Comissão: censura|Investigado: defesa
+
+# adm-01-estado|E o Estado, mudou?|b
+g: Professor, o presidente mudou, mas o INSS abriu na segunda. O que mudou?
+n: Mudou o governo! O Estado continua.
+1: Estado é a pessoa jurídica: povo, território e governo soberano.
+2: Governo decide o rumo. Administração executa: atende, fiscaliza e paga.
+x: Só o Executivo tem administração?
+q: Um tribunal que faz concurso está administrando?
+r: Está! Os três Poderes administram.
+q: Agora, a pegadinha. O Município tem soberania ou autonomia?
+r: Autonomia! Soberania é do Brasil.
+A Mudou o presidente,|o INSS abriu igual|O Estado continua|ok
+S fa Estado: pessoa jurídica@1:estado; ta Povo, território e governo@1:povo; fd Governo: decide@2:decide; fo Administração: executa@2:executa
+X Só o Executivo|tem administração?@administração
+O Tribunal faz concurso.<br>Está administrando?|*Está|Não está|Os três Poderes administram@três
+O O Município tem…|Soberania|*Autonomia|Soberania é do Brasil@soberania
+Z Estado: permanece|Governo: decide|Administração: executa
+
+# adm-09-processo|Recurso no lugar errado|d
+g: Professor, mandei o recurso no prazo, mas para o órgão errado. Perdi tudo?
+n: Não perdeu! A Administração indica o órgão certo e devolve o prazo.
+1: No processo federal, o prazo comum do recurso é de dez dias.
+2: Quem julga o recurso pode até piorar a decisão, mas antes ouve você.
+x: E a revisão também pode piorar?
+q: Surgiu fato novo, e pedi revisão da punição. Ela pode aumentar?
+r: Não pode! Só o recurso pode agravar.
+q: Agora, a pegadinha. O órgão pode exigir depósito para eu recorrer?
+r: Não pode! O Supremo proibiu na súmula vinculante vinte e um.
+A Recurso no prazo,|no órgão errado|Prazo devolvido!|ok
+S fo Órgão errado: devolve o prazo@1:processo; fd Recurso: 10 dias@1:dez; fc Pode piorar a decisão@2:piorar; tc Mas ouve você antes@2:ouve
+X A revisão também|pode piorar?@piorar
+O A revisão pode<br>aumentar a punição?|Pode|*Não pode|Só o recurso agrava@recurso
+O Exigir depósito<br>para recorrer?|*Não pode|Pode|Súmula Vinculante 21@vinculante
+Z Recurso: 10 dias|Revisão: não agrava|Depósito: proibido
+
+# info-01-internet|Trabalhar de casa|b
+g: Professor, preciso usar de casa um sistema que só existe na rede do INSS. Dá?
+n: Dá! Usamos uma rede privada virtual, que cria um túnel protegido.
+1: Internet é a rede mundial e pública. Intranet é a rede interna da organização.
+2: Extranet é uma parte da intranet aberta a parceiros autorizados.
+x: Internet e Web são iguais?
+q: A Web é a própria internet ou um serviço dela?
+r: Um serviço! O correio eletrônico é outro.
+q: Agora, a pegadinha. Quem traduz o nome do site em número: DNS ou DHCP?
+r: DNS! O outro distribui os números aos aparelhos.
+A Sistema interno,|eu em casa|Use uma VPN|ok
+S fd Internet: pública@1:pública; fa Intranet: interna@1:interna; fc Extranet: parceiros@2:parceiros
+X Internet e Web|são iguais?@iguais
+O A Web é…|A internet|*Um serviço dela|O e-mail é outro serviço@correio
+O Nome do site em número:|*DNS|DHCP|DHCP distribui os números@distribui
+Z Intranet: rede interna|Web: um serviço|DNS: nome em número
+
+# info-02-ferramentas|Sumiu da nuvem também|d
+g: Professor, apaguei a pasta no computador, e ela sumiu da nuvem. Por quê?
+n: Porque a nuvem estava sincronizando! Ela copia tudo, até o que você apaga.
+1: Backup é diferente. É uma cópia separada, para recuperar o que se perdeu.
+2: O completo copia tudo. O incremental copia só o que mudou desde o último backup.
+x: E o diferencial?
+q: O diferencial copia o que mudou desde o último completo ou desde o último de qualquer tipo?
+r: Desde o último completo! Por isso, é mais simples de restaurar.
+q: Agora, a pegadinha. Desliguei o computador. A memória RAM guarda o texto?
+r: Não guarda! Ela se apaga. Quem guarda é o disco.
+A Apaguei a pasta,|sumiu da nuvem|Sincronizar não é backup|cre
+S fd Backup: cópia separada@1:separada; fa Completo: tudo@2:tudo; fo Incremental: só o que mudou@2:mudou
+X E o|diferencial?@diferencial
+O O diferencial copia<br>desde o último…|*Completo|De qualquer tipo|Mais simples de restaurar@simples
+O Sem energia, a RAM<br>guarda o texto?|*Não guarda|Guarda|Quem guarda é o disco@disco
+Z Nuvem: sincroniza|Backup: cópia separada|RAM: apaga ao desligar
+
+# info-03-libreoffice|O cifrão que segura|b
+g: Professor, copiei a fórmula para a linha de baixo, e um número mudou, e o outro não. Por quê?
+n: Por causa do cifrão! Ele segura o que vem depois dele.
+1: Sem cifrão, a linha anda junto. A um vira A dois.
+2: Com cifrão na coluna e na linha, B um continua B um.
+x: E para somar um pedaço da planilha?
+q: Para somar de A um até A cinco, uso dois-pontos ou ponto e vírgula?
+r: Dois-pontos! Ponto e vírgula separa células soltas.
+q: Agora, a pegadinha. A média conta a célula vazia?
+r: Não conta! Mas conta a célula com zero.
+A =A1*$B$1|copiei para baixo|=A2*$B$1|ok
+S fd A1 vira A2@1:anda; td Sem cifrão, anda@1:dois; fo $B$1 continua $B$1@2:continua; to Com cifrão, fica@2:continua
+X E para somar|um pedaço?@pedaço
+O De A1 até A5:|*A1:A5|A1;A5|Dois-pontos: intervalo@dois-pontos
+O A média conta<br>a célula vazia?|Conta|*Não conta|Mas conta o zero@zero
+Z $ segura a célula|Dois-pontos: de… até…|Média: ignora a vazia
+
+# info-04-windows|Cadê a Lixeira?|d
+g: Professor, apaguei um arquivo com Shift e Delete. Ele está na Lixeira?
+n: Não está! Esse atalho apaga sem passar por lá.
+1: Só com Delete, o arquivo do disco vai para a Lixeira. Dá para restaurar.
+2: Arquivo do pendrive, em regra, também não vai para a Lixeira.
+x: E para bloquear a tela?
+q: Para bloquear, uso a tecla Windows com L ou com D?
+r: Com L! Com D, aparece a área de trabalho.
+q: Agora, a pegadinha. Apaguei o atalho. O programa foi desinstalado?
+r: Não foi! O atalho é só um caminho até ele.
+A Shift + Delete:|foi à Lixeira?|Não foi!|cre
+S fo Delete: vai à Lixeira@1:lixeira; to Dá para restaurar@1:restaurar; fc Pendrive: em regra, não vai@2:pendrive
+X E para bloquear|a tela?@tela
+O Bloquear a tela:|*Windows + L|Windows + D|Com D: área de trabalho@área
+O Apagar o atalho<br>desinstala?|*Não desinstala|Desinstala|É só um caminho@caminho
+Z Shift + Delete: sem volta|Windows + L: bloqueia|Atalho não é programa
+
+# info-05-navegacao|Todos viram os endereços|b
+g: Professor, mandei um aviso para duzentas pessoas, e todas viram o endereço das outras. Onde errei?
+n: No campo! Era para usar a cópia oculta.
+1: Para e cópia comum mostram os endereços a todos.
+2: Na cópia oculta, ninguém vê quem está ali.
+x: E quem está na cópia oculta recebe as respostas?
+q: Alguém clicou em responder a todos. A cópia oculta recebe?
+r: Não recebe! Essa resposta não chega a ela.
+q: Agora, a pegadinha. A navegação anônima me esconde da rede da empresa?
+r: Não esconde! Ela só não guarda o histórico no aparelho.
+A 200 pessoas viram|todos os e-mails|Use Cco!|ok
+S fd Para: todos veem@1:para; fc Cc: todos veem@1:mostram; fo Cco: ninguém vê@2:oculta
+X A cópia oculta|recebe as respostas?@respostas
+O Responder a todos:<br>chega a quem está em Cco?|Chega|*Não chega|A resposta não vai para Cco@chega
+O Janela anônima esconde<br>da rede?|*Não esconde|Esconde|Só não guarda histórico@histórico
+Z Cc: todos veem|Cco: oculto|Anônima: sem histórico
+
+# info-06-seguranca|Benefício bloqueado?|d
+g: Professor, chegou a mensagem: seu benefício será bloqueado em uma hora, clique aqui. O que eu faço?
+n: Não clique! Isso é golpe. Entre pelo endereço oficial, digitado por você.
+1: O golpe que finge ser confiável se chama phishing. Ele usa a pressa e o medo.
+2: Vírus precisa de um arquivo para se espalhar. Worm se espalha sozinho pela rede.
+x: E duas senhas protegem mais?
+q: Usar duas senhas é ter dois fatores de proteção?
+r: Não é! As duas são algo que você sabe. Falta algo que você tem, como o celular.
+q: Agora, a pegadinha. A assinatura digital esconde o conteúdo?
+r: Não esconde! Ela prova quem assinou e se algo mudou.
+A “Bloqueio em 1 hora.|Clique aqui!”|É golpe!|cre
+S fc Phishing: finge ser confiável@1:phishing; fd Vírus: precisa de arquivo@2:arquivo; fa Worm: se espalha sozinho@2:sozinho
+X Duas senhas|protegem mais?@mais
+O Duas senhas são<br>dois fatores?|*Não são|São|Falta algo que você tem@celular
+O Assinatura digital<br>esconde o texto?|Esconde|*Não esconde|Prova quem assinou@prova
+Z Pressa e medo: golpe|Worm anda sozinho|2 fatores: sei e tenho
+
+# rlm-02-tautologia|Ele nunca erra|b
+g: Professor, meu amigo disse: amanhã vai chover ou não vai chover. Ele pode errar?
+n: Não pode! Essa frase é sempre verdadeira. É uma tautologia.
+1: Sempre verdadeira: tautologia. Sempre falsa: contradição.
+2: Às vezes verdadeira, às vezes falsa: contingência.
+x: Como eu descubro?
+q: Montei a tabela e achei uma linha falsa. Ainda pode ser tautologia?
+r: Não pode! Basta uma linha falsa.
+q: Agora, a pegadinha. Vai chover e não vai chover. Que tipo é?
+r: Contradição! As duas partes nunca são verdadeiras juntas.
+A Vai chover ou|não vai chover|Sempre verdadeira!|ok
+S fo Tautologia: sempre V@1:tautologia; fc Contradição: sempre F@1:contradição; fd Contingência: às vezes@2:contingência
+X Como eu|descubro?@descubro
+O Uma linha falsa.<br>É tautologia?|*Não pode|Pode ser|Basta uma linha F@basta
+O Chove E não chove:|Tautologia|*Contradição|Nunca juntas@nunca
+Z Sempre V: tautologia|Sempre F: contradição|Misturou: contingência
