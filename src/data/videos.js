@@ -3,3 +3,15 @@
 export const VIDEOS = {};
 export const ID_YOUTUBE = /^[A-Za-z0-9_-]{11}$/;
 export function videoDaAula(id) { const v = VIDEOS[id]; return v && ID_YOUTUBE.test(v.youtube) ? v : null; }
+
+// Videoaulas interativas, desenhadas pelo app (motor em logic/videoaula.js). São as mesmas da SEFAZ: '<aula daqui>': ['<lote>', '<videoaula>'].
+const doLote = ([lote, id]) => async () => {
+  const [{ ATOS }, { linha }, { criarCena }] = await Promise.all([import(`../videoaulas/${lote}.js`), import(`../videoaulas/linha/${id}.js`), import('../logic/cena-kit.js')]);
+  return { CENA: criarCena({ aula: id, linha, ...ATOS[id] }) };
+};
+const CENAS = {
+  'const-01-direitos': ['const', 'const-01-direitos'],
+  'const-02-administracao': ['const', 'const-05-adm-publica'],
+};
+export const AULAS_COM_CENA = Object.keys(CENAS);
+export const cenaDaAula = (id) => (CENAS[id] ? doLote(CENAS[id]) : null);
